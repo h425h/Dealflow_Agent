@@ -1,0 +1,176 @@
+month,category,label,amount
+2024-11,cogs,Hosting,13776.19
+2024-11,cogs,Customer support salaries,24468.85
+2024-11,rnd,Model API and inference,16936.76
+2024-11,rnd,Engineering salaries,145141.5
+2024-11,sales,Customer onboarding,10976.36
+2024-11,sales,Sales and marketing,98494.04
+2024-11,ga,"Rent, legal and finance",41212.32
+2024-12,cogs,Hosting,13707.31
+2024-12,cogs,Customer support salaries,23762.35
+2024-12,rnd,Model API and inference,18061.83
+2024-12,rnd,Engineering salaries,150612.41
+2024-12,sales,Customer onboarding,11014.15
+2024-12,sales,Sales and marketing,96295.01
+2024-12,ga,"Rent, legal and finance",41239.78
+2025-01,cogs,Hosting,13519.19
+2025-01,cogs,Customer support salaries,24147.69
+2025-01,rnd,Model API and inference,18207.6
+2025-01,rnd,Engineering salaries,142343.12
+2025-01,sales,Customer onboarding,11484.24
+2025-01,sales,Sales and marketing,101491.82
+2025-01,ga,"Rent, legal and finance",44267.69
+2025-02,cogs,Hosting,14747.39
+2025-02,cogs,Customer support salaries,25012.86
+2025-02,rnd,Model API and inference,19139.24
+2025-02,rnd,Engineering salaries,149212.61
+2025-02,sales,Customer onboarding,11640.61
+2025-02,sales,Sales and marketing,98347.9
+2025-02,ga,"Rent, legal and finance",45041.65
+2025-03,cogs,Hosting,14081.58
+2025-03,cogs,Customer support salaries,26261.69
+2025-03,rnd,Model API and inference,18993.3
+2025-03,rnd,Engineering salaries,154688.3
+2025-03,sales,Customer onboarding,11483.78
+2025-03,sales,Sales and marketing,106910.51
+2025-03,ga,"Rent, legal and finance",44913.44
+2025-04,cogs,Hosting,14728.83
+2025-04,cogs,Customer support salaries,26469.41
+2025-04,rnd,Model API and inference,19155.81
+2025-04,rnd,Engineering salaries,157725.84
+2025-04,sales,Customer onboarding,12025.82
+2025-04,sales,Sales and marketing,103590.43
+2025-04,ga,"Rent, legal and finance",45470.57
+2025-05,cogs,Hosting,15559.12
+2025-05,cogs,Customer support salaries,26426.84
+2025-05,rnd,Model API and inference,19858.29
+2025-05,rnd,Engineering salaries,163822.88
+2025-05,sales,Customer onboarding,12663.51
+2025-05,sales,Sales and marketing,106439.58
+2025-05,ga,"Rent, legal and finance",47424.65
+2025-06,cogs,Hosting,14903.21
+2025-06,cogs,Customer support salaries,26479.85
+2025-06,rnd,Model API and inference,20412.01
+2025-06,rnd,Engineering salaries,156327.29
+2025-06,sales,Customer onboarding,12353.55
+2025-06,sales,Sales and marketing,110715.39
+2025-06,ga,"Rent, legal and finance",47291.53
+2025-07,cogs,Hosting,15883.8
+2025-07,cogs,Customer support salaries,27413.3
+2025-07,rnd,Model API and inference,19892.62
+2025-07,rnd,Engineering salaries,165046.87
+2025-07,sales,Customer onboarding,13181.46
+2025-07,sales,Sales and marketing,112409.17
+2025-07,ga,"Rent, legal and finance",47283.0
+2025-08,cogs,Hosting,15910.64
+2025-08,cogs,Customer support salaries,27974.58
+2025-08,rnd,Model API and inference,21434.29
+2025-08,rnd,Engineering salaries,164936.16
+2025-08,sales,Customer onboarding,12913.08
+2025-08,sales,Sales and marketing,116236.57
+2025-08,ga,"Rent, legal and finance",46964.71
+2025-09,cogs,Hosting,15727.93
+2025-09,cogs,Customer support salaries,27650.52
+2025-09,rnd,Model API and inference,21198.26
+2025-09,rnd,Engineering salaries,163812.24
+2025-09,sales,Customer onboarding,12969.83
+2025-09,sales,Sales and marketing,114890.13
+2025-09,ga,"Rent, legal and finance",47877.74
+2025-10,cogs,Hosting,16465.48
+2025-10,cogs,Customer support salaries,29997.97
+2025-10,rnd,Model API and inference,21264.94
+2025-10,rnd,Engineering salaries,177068.53
+2025-10,sales,Customer onboarding,12973.86
+2025-10,sales,Sales and marketing,120222.39
+2025-10,ga,"Rent, legal and finance",51674.59
+2025-11,cogs,Hosting,16541.37
+2025-11,cogs,Customer support salaries,29109.92
+2025-11,rnd,Model API and inference,20991.82
+2025-11,rnd,Engineering salaries,181411.48
+2025-11,sales,Customer onboarding,13200.85
+2025-11,sales,Sales and marketing,114928.97
+2025-11,ga,"Rent, legal and finance",52523.86
+2025-12,cogs,Hosting,16590.4
+2025-12,cogs,Customer support salaries,29233.81
+2025-12,rnd,Model API and inference,21513.07
+2025-12,rnd,Engineering salaries,181501.6
+2025-12,sales,Customer onboarding,13898.15
+2025-12,sales,Sales and marketing,124215.3
+2025-12,ga,"Rent, legal and finance",50923.23
+2026-01,cogs,Hosting,17958.26
+2026-01,cogs,Customer support salaries,29630.97
+2026-01,rnd,Model API and inference,22455.06
+2026-01,rnd,Engineering salaries,182662.21
+2026-01,sales,Customer onboarding,14236.23
+2026-01,sales,Sales and marketing,127220.28
+2026-01,ga,"Rent, legal and finance",52212.93
+2026-02,cogs,Hosting,17178.9
+2026-02,cogs,Customer support salaries,30167.93
+2026-02,rnd,Model API and inference,23022.76
+2026-02,rnd,Engineering salaries,184629.58
+2026-02,sales,Customer onboarding,14069.17
+2026-02,sales,Sales and marketing,121946.98
+2026-02,ga,"Rent, legal and finance",51855.37
+2026-03,cogs,Hosting,18084.68
+2026-03,cogs,Customer support salaries,31641.57
+2026-03,rnd,Model API and inference,22977.23
+2026-03,rnd,Engineering salaries,183005.43
+2026-03,sales,Customer onboarding,14183.91
+2026-03,sales,Sales and marketing,130923.48
+2026-03,ga,"Rent, legal and finance",54605.55
+2026-04,cogs,Hosting,18216.45
+2026-04,cogs,Customer support salaries,32226.71
+2026-04,rnd,Model API and inference,22714.54
+2026-04,rnd,Engineering salaries,193035.65
+2026-04,sales,Customer onboarding,15284.04
+2026-04,sales,Sales and marketing,126240.22
+2026-04,ga,"Rent, legal and finance",55823.05
+2026-05,cogs,Hosting,18766.66
+2026-05,cogs,Customer support salaries,32003.19
+2026-05,rnd,Model API and inference,23336.49
+2026-05,rnd,Engineering salaries,192931.12
+2026-05,sales,Customer onboarding,15202.13
+2026-05,sales,Sales and marketing,133926.43
+2026-05,ga,"Rent, legal and finance",57389.71
+2026-06,cogs,Hosting,18392.64
+2026-06,cogs,Customer support salaries,33001.5
+2026-06,rnd,Model API and inference,24414.96
+2026-06,rnd,Engineering salaries,200547.98
+2026-06,sales,Customer onboarding,15399.0
+2026-06,sales,Sales and marketing,136472.62
+2026-06,ga,"Rent, legal and finance",56286.73
+2026-07,cogs,Hosting,19226.55
+2026-07,cogs,Customer support salaries,35016.05
+2026-07,rnd,Model API and inference,26322.95
+2026-07,rnd,Engineering salaries,209886.78
+2026-07,sales,Customer onboarding,16599.48
+2026-07,sales,Sales and marketing,143069.41
+2026-07,ga,"Rent, legal and finance",61766.1
+2026-08,cogs,Hosting,21584.02
+2026-08,cogs,Customer support salaries,38141.12
+2026-08,rnd,Model API and inference,27791.39
+2026-08,rnd,Engineering salaries,226987.44
+2026-08,sales,Customer onboarding,16769.94
+2026-08,sales,Sales and marketing,148828.21
+2026-08,ga,"Rent, legal and finance",62156.52
+2026-09,cogs,Hosting,21879.61
+2026-09,cogs,Customer support salaries,39671.74
+2026-09,rnd,Model API and inference,28564.77
+2026-09,rnd,Engineering salaries,228590.55
+2026-09,sales,Customer onboarding,18840.49
+2026-09,sales,Sales and marketing,160791.06
+2026-09,ga,"Rent, legal and finance",66735.15
+2026-10,cogs,Hosting,23308.99
+2026-10,cogs,Customer support salaries,41597.75
+2026-10,rnd,Model API and inference,31388.25
+2026-10,rnd,Engineering salaries,254595.75
+2026-10,sales,Customer onboarding,19264.7
+2026-10,sales,Sales and marketing,160397.38
+2026-10,ga,"Rent, legal and finance",69712.04
+2026-11,cogs,Hosting,24315.91
+2026-11,cogs,Customer support salaries,42921.8
+2026-11,rnd,Model API and inference,31856.89
+2026-11,rnd,Engineering salaries,260179.25
+2026-11,sales,Customer onboarding,20665.9
+2026-11,sales,Sales and marketing,181897.66
+2026-11,ga,"Rent, legal and finance",77888.85

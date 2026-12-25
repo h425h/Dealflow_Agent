@@ -1,0 +1,73 @@
+{
+ "paid": 2669200.0,
+ "drops": [
+  {
+   "reason": "pilot",
+   "customer": "Upland Strata Group",
+   "amount": 180000
+  },
+  {
+   "reason": "pilot",
+   "customer": "Jarrah Logistics Pty Ltd",
+   "amount": 84000
+  },
+  {
+   "reason": "pilot",
+   "customer": "Tamar Physio Group",
+   "amount": 84000
+  },
+  {
+   "reason": "not_live",
+   "customer": "Cinder Surveying Holdings Pty Ltd",
+   "amount": 180000
+  },
+  {
+   "reason": "not_live",
+   "customer": "Ironbark Foods Pty Ltd",
+   "amount": 72000
+  },
+  {
+   "reason": "opt_out",
+   "customer": "Cobalt Strata Group",
+   "amount": 120000
+  },
+  {
+   "reason": "ramp",
+   "customer": "Harrow Roofing Ltd",
+   "amount": 86400
+  },
+  {
+   "reason": "ramp",
+   "customer": "Orana Nurseries Group",
+   "amount": 57600
+  },
+  {
+   "reason": "usage_peak",
+   "customer": "Zephyr Dental Group",
+   "amount": 72000.0
+  },
+  {
+   "reason": "churned",
+   "customer": "Gully Cabinets Group",
+   "amount": 36000
+  },
+  {
+   "reason": "one_off",
+   "customer": "Drover Pathology Ltd",
+   "amount": 144000
+  },
+  {
+   "reason": "overdue",
+   "customer": "Quarry Pathology Holdings Pty Ltd",
+   "amount": 180000
+  },
+  {
+   "reason": "underbilled",
+   "customer": "Trellis Nurseries Ltd",
+   "amount": 24000
+  }
+ ],
+ "circular": [
+  "Juniper Roofing Ltd"
+ ]
+}
