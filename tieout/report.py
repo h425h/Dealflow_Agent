@@ -3,6 +3,7 @@ number rounded to cents; every figure that matters is also a named fact with a s
 so a memo can refer to it by name."""
 from __future__ import annotations
 
+from datetime import date
 from decimal import Decimal
 from typing import Any, Dict, Optional
 
@@ -84,6 +85,9 @@ def analyse(room: DataRoom) -> Dict[str, Any]:
         view = price(Decimal(pre), Decimal(inv), ladder.claimed, ladder.paid)
         out["price"] = {k: num(getattr(view, k)) for k in view.__dataclass_fields__}
     out["facts"] = facts(out)
+    from .memo import default_draft, founder_email
+    out["memo_draft"] = default_draft(out)
+    out["founder_questions"] = founder_email(out)
     return out
 
 
@@ -101,7 +105,8 @@ def facts(r: Dict[str, Any]) -> Dict[str, Dict[str, Any]]:
             out[name] = {"value": value, "text": text, "source": source}
 
     lad = r["ladder"]
-    add("as_of", r["as_of"], r["as_of"], "company.json")
+    d = date.fromisoformat(r["as_of"])
+    add("as_of", r["as_of"], f"{d.day} {d:%B %Y}", "company.json")
     add("arr.claimed", lad["claimed"], money(lad["claimed"]), "the company's claim")
     for rung, how in (("contracted", "signed contracts"), ("live", "live recurring contracts"),
                       ("billed", "current invoices"), ("paid", "invoices matched to bank receipts")):

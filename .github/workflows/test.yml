@@ -28,3 +28,15 @@ jobs:
       - run: python -m pytest -q
       - run: python -m tieout check demo/lintel
       - run: docker build -t tieout . && docker run -d -p 8080:8080 tieout && sleep 6 && curl -fsS localhost:8080/ping
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - uses: actions/setup-node@v5
+        with: { node-version: "22", cache: npm, cache-dependency-path: web/package-lock.json }
+      - name: The site ships the current engine and demo
+        run: python scripts/export_web.py --check
+      - run: npm ci && npm run build && npm test && npm run e2e
+        working-directory: web
