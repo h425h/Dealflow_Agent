@@ -7,8 +7,10 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections import defaultdict
 from difflib import SequenceMatcher
-from typing import Dict, Iterable, List, Optional, Tuple
+from functools import lru_cache
+from typing import Dict, Iterable, Optional, Set, Tuple
 
 _SUFFIX = {
     "pty", "ltd", "limited", "inc", "llc", "corp", "corporation", "co", "company", "gmbh",
@@ -18,46 +20,51 @@ _NOISE = {"direct", "credit", "deposit", "transfer", "payment", "from", "osko", 
           "inward", "tt", "ref", "inv", "invoice", "remittance", "swift", "intl", "wire"}
 
 
-def tokens(name: str) -> List[str]:
+@lru_cache(maxsize=100_000)
+def tokens(name: str) -> Tuple[str, ...]:
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     s = s.replace("&", " and ").replace("'", "")
     words = re.findall(r"[a-z0-9]+", s)
     kept = [w for w in words if w not in _SUFFIX]
-    return kept or words
+    return tuple(kept or words)
 
 
-def _same(customer_word: str, bank_word: str) -> bool:
-    if customer_word == bank_word:
-        return True
-    # Banks cut descriptions short: "stra" for "strata". Never the reverse.
-    return len(bank_word) >= 4 and customer_word.startswith(bank_word)
+class Payers:
+    """Find the customer named on a bank line.
+
+    A customer scores the share of its name words that appear on the line. Banks cut
+    descriptions short, so "stra" counts for "strata", but never the reverse. Words are
+    indexed, so a line is only compared with customers it could plausibly name.
+    """
+
+    def __init__(self, customers: Iterable[str]):
+        self.words = {c: tokens(c) for c in customers}
+        self.index: Dict[str, Set[Tuple[str, int]]] = defaultdict(set)
+        for c, words in self.words.items():
+            for n, w in enumerate(words):
+                for end in range(min(4, len(w)), len(w) + 1):
+                    self.index[w[:end] if end >= 4 else w].add((c, n))
+
+    def find(self, description: str, threshold: float = 0.6) -> Tuple[Optional[str], bool]:
+        """(customer, ambiguous). Two equally good candidates are reported as ambiguous
+        and not guessed at."""
+        found: Dict[str, Set[int]] = defaultdict(set)
+        for w in tokens(description):
+            if w not in _NOISE:
+                for c, n in self.index.get(w, ()):
+                    found[c].add(n)
+        scores = {c: len(ns) / len(self.words[c]) for c, ns in found.items()}
+        best = max(scores.values(), default=0.0)
+        if best < threshold:
+            return None, False
+        top = [c for c, s in scores.items() if s == best]
+        longest = max(len(self.words[c]) for c in top)       # "Harbour City Strata" over "Harbour"
+        top = [c for c in top if len(self.words[c]) == longest]
+        return (top[0], False) if len(top) == 1 else (None, True)
 
 
-def score(customer: str, description: str) -> float:
-    """Share of the customer's name words that appear in the description."""
-    want = tokens(customer)
-    have = [w for w in tokens(description) if w not in _NOISE]
-    if not want:
-        return 0.0
-    return sum(1 for w in want if any(_same(w, h) for h in have)) / len(want)
-
-
-def best_match(description: str, customers: Iterable[str],
-               threshold: float = 0.6) -> Tuple[Optional[str], bool]:
-    """(customer, ambiguous). Two equally good candidates are reported as ambiguous
-    and not guessed at."""
-    ranked = sorted(((score(c, description), c) for c in customers), key=lambda p: (-p[0], p[1]))
-    if not ranked or ranked[0][0] < threshold:
-        return None, False
-    if len(ranked) > 1 and ranked[1][0] == ranked[0][0]:
-        # "Harbour" beats nothing if both score 1.0; prefer the longer full match.
-        top = [c for s, c in ranked if s == ranked[0][0]]
-        longest = max(len(tokens(c)) for c in top)
-        top = [c for c in top if len(tokens(c)) == longest]
-        if len(top) > 1:
-            return None, True
-        return top[0], False
-    return ranked[0][1], False
+def best_match(description: str, customers: Iterable[str], threshold: float = 0.6) -> Tuple[Optional[str], bool]:
+    return Payers(customers).find(description, threshold)
 
 
 def link(names: Iterable[str], known: Iterable[str]) -> Dict[str, str]:

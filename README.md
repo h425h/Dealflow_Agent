@@ -1,21 +1,111 @@
 # Deal Flow Agent
 
-An agentic VC deal-flow system that runs a company through a four-phase diligence
-funnel — sourcing, screening, preliminary evaluation, and deep diligence — the
-way a real investment committee process is structured (mapped from MGMT 2640,
-Wharton's Venture Capital and Entrepreneurial Management course). Each phase is
-a Claude agent with tool-use access to a scoped set of connectors (arXiv,
-Tavily web search, GitHub); it decides what to search, synthesizes what
-it finds, and returns a verdict with a confidence score and explicit rationale.
-Between every phase, a human decides whether to advance, kill, or dig deeper —
-the system never autonomously kills a deal. State from every run is saved as
-JSON, so any verdict is fully auditable back to the searches that produced it.
+Two tools for the part of venture capital that happens before the decision.
 
-This is a personal project built to learn agentic system design for real and
-to have a working artifact for VC internship conversations — not a course
-submission, and not a production tool.
+1. **[Tieout](#tieout)** takes a startup's data room and checks its claimed ARR against its own contracts, invoices and bank receipts. New, December 2026.
+2. **[The screening agent](#the-screening-agent)** takes a company name and runs four phases of diligence on public information, with a person deciding between each.
+
+They answer different questions. The screening agent's main finding was that public data runs out: more searching produced more caveats and no more conviction. Tieout starts where it stopped, with the company's private records.
 
 ---
+
+# Tieout
+
+![The ledger for a made-up company: A$3.99m claimed, A$2.67m paid, and each reason for the difference](docs/tieout.png)
+
+*Lintel is made up. So is every customer and payment in it.*
+
+## Why this
+
+Investment teams already use AI to research companies and draft memos. The ARR figure in the memo usually still comes from the deck, and ARR has no audited definition. [TechCrunch reported in May 2026](https://techcrunch.com/2026/05/22/how-vcs-and-founders-use-inflated-arr-to-kingmake-ai-startups/) that startups present signed contracts, free pilots and a single month times twelve as ARR, and that one investor had seen contracted ARR 70% above the real figure.
+
+Checking it means matching every contract to its invoices and every invoice to the bank. It's slow, and easy to skip on a small round. It's also mostly matching and arithmetic, which should be code. A language model shouldn't be trusted with it, and here it isn't.
+
+## What it does
+
+**Walks the claim down to the bank.** Claimed, contracted, live, invoiced, paid. Each dollar that drops out does so once, for one of 16 reasons, against a named customer and the file rows that show it. The ladder always adds up to the cent.
+
+**Explains the gap.** When a claim doesn't match, it tests looser definitions of the same metric. "Your 115% retention counts only the customers who stayed" starts a better conversation than "your number is wrong".
+
+**Shows what it does to the deal.** The round's multiple on both figures, ownership, SAFEs and option pools, who gets paid at exit, and the sale price a fund of a given size needs.
+
+**Writes a memo that can't misquote the records.** Memos are drafted with placeholders like `{{arr.paid}}` and code fills them in. A draft with a typed figure is refused, whoever wrote it.
+
+**Remembers.** Decisions and predictions go into a log where later edits show. It scores how often predictions came true, and flags a company you passed on once its numbers meet the conditions you set. In [Jang and Kaplan's study of 8,000 deals at one fund](https://www.nber.org/papers/w33483), team scores explained who raised a first round and not who did well later. A fund can only learn that about itself if it wrote its scores down first.
+
+## Use it
+
+**In the browser.** `cd web && npm install && npm run dev`. The engine is Python running inside the tab, so the files never leave your computer. The page's security policy only lets it talk to its own site, and a test fails if it sends anything.
+
+**On the command line.** No packages needed.
+
+```
+python -m tieout check demo/lintel
+python -m tieout questions demo/lintel      # a message to the founder
+python -m tieout memo demo/lintel           # the numbers section of a memo
+```
+
+**Inside Claude.** Keep one folder per deal, then connect it as an MCP server:
+
+```
+pip install -e ".[mcp]"
+claude mcp add tieout -- python -m tieout mcp --root ~/deals
+```
+
+Then ask: "Check Lintel. Which customers would you call first, and what are the rows behind the overdue one?" There are 12 tools. Three add to the decision log and the rest only read.
+
+**With a model.** Reading claims out of a deck, writing the memo in prose and answering questions need one. Set `ANTHROPIC_API_KEY`, or `TIEOUT_PROVIDER=bedrock` to use an AWS login. Start with `python -m tieout ping-model`. See [docs/DEPLOY.md](docs/DEPLOY.md) for hosting.
+
+## The files it reads
+
+| File | Needed | Holds |
+|---|---|---|
+| `company.json` | yes | name, reporting date, currency, claims, round terms, exchange rates |
+| `contracts.csv` | yes | customer, type, dates, yearly value, opt-out date |
+| `invoices.csv` | yes | amount, due date, service period, credit notes |
+| `bank.csv` | for "paid" | date, description, amount |
+| `arr_schedule.csv` | no | the company's own list of customers and ARR |
+| `costs.csv` | no | monthly costs, for gross margin and burn |
+
+[demo/lintel](demo/lintel) has one of each. Common column names from accounting exports are recognised. A row that can't be read is reported and skipped.
+
+## How well it works
+
+`bench/` writes data rooms with known mistakes and scores the engine on them. The generator shares no code with the engine. These are 1,000 rooms with mistakes and 1,000 without, on seeds that weren't used while building it.
+
+| | Tidy files | Untidy files |
+|---|---|---|
+| Planted mistakes found | 5,441 of 5,441 | 5,433 of 5,441 |
+| Paid ARR exactly right | 2,000 of 2,000 | 1,386 of 2,000 |
+| Paid ARR too high | 0 | **0** |
+| False alarms | 0 | 808 |
+
+Untidy means misspelled customers, invoices with no contract number, parent companies paying under another name, and 2% of receipts missing.
+
+**Read the tidy column with suspicion.** I wrote both the mistakes and the thing that finds them. It shows the engine does what it's meant to, and it doesn't show how it does on a real company's books. It hasn't been run on any yet.
+
+**The untidy column says more.** When a receipt is missing, the engine can't tell it from an unpaid invoice, so it says "overdue" and gives you a question to ask. All of its errors made paid ARR too low. None made it too high.
+
+The benchmark also earned its place. It caught payments marked overdue because a bank fee made them slightly short, and a customer with no contract being merged with a similarly named one that had a contract.
+
+## What it doesn't do
+
+- It can't detect forged documents. If the contracts, invoices and bank file are all fake and agree with each other, it will agree too. Ask for read-only bank access.
+- It doesn't say why a gap exists. That's for the founder to answer.
+- It reads CSV files. It doesn't read contract PDFs or connect to Xero, Stripe or a CRM yet.
+- It expects subscription or usage revenue. Marketplaces and hardware need different ladders.
+- It isn't an audit, and it isn't investment advice.
+
+---
+
+# The screening agent
+
+An agentic system that runs a company through a four-phase diligence funnel on public information: sourcing, screening, preliminary evaluation and deep diligence, mapped from MGMT 2640, Wharton's Venture Capital and Entrepreneurial Management course. Each phase is a Claude agent with tool-use access to a scoped set of connectors (arXiv, Tavily web search, GitHub). It decides what to search and returns a verdict with a confidence score and a rationale. Between phases a person decides whether to advance, kill or dig deeper. Every run is saved, so a verdict can be traced to the searches behind it.
+
+```
+pip install -r requirements.txt
+python cli/run.py "Slang.ai"
+```
 
 ## The thesis it encodes
 
@@ -188,6 +278,8 @@ prompt and a hard per-phase search cap (4 searches for Phases 1–2, 1 for Phase
 - [`docs/phase-tests.md`](docs/phase-tests.md) — the per-phase diligence test
   spec: exactly what each funnel phase tests a company for, and why.
 
+---
+
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT. See [`LICENSE`](LICENSE).

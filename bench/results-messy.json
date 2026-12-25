@@ -1,0 +1,97 @@
+{
+ "cases": 1000,
+ "clean_cases": 1000,
+ "planted": 5441,
+ "found": 5433,
+ "false_alarms": 808,
+ "clean_with_false_alarm": 289,
+ "paid_arr_exact": 1386,
+ "paid_arr_within_2pct": 1464,
+ "too_high": 0,
+ "too_low": 614,
+ "worst_error_pct": 37.5,
+ "bridges_exact": true,
+ "mean_overstatement_pct": 22.8,
+ "by_type": {
+  "pilot": {
+   "planted": 363,
+   "found": 363,
+   "false": 0
+  },
+  "not_live": {
+   "planted": 311,
+   "found": 311,
+   "false": 0
+  },
+  "churned": {
+   "planted": 345,
+   "found": 345,
+   "false": 0
+  },
+  "one_off": {
+   "planted": 349,
+   "found": 349,
+   "false": 0
+  },
+  "opt_out": {
+   "planted": 349,
+   "found": 349,
+   "false": 0
+  },
+  "ramp": {
+   "planted": 323,
+   "found": 323,
+   "false": 0
+  },
+  "usage_peak": {
+   "planted": 356,
+   "found": 356,
+   "false": 0
+  },
+  "unbilled": {
+   "planted": 333,
+   "found": 333,
+   "false": 0
+  },
+  "underbilled": {
+   "planted": 345,
+   "found": 345,
+   "false": 0
+  },
+  "credited": {
+   "planted": 339,
+   "found": 339,
+   "false": 0
+  },
+  "overdue": {
+   "planted": 351,
+   "found": 349,
+   "false": 342
+  },
+  "no_contract": {
+   "planted": 336,
+   "found": 336,
+   "false": 0
+  },
+  "over_contract": {
+   "planted": 321,
+   "found": 321,
+   "false": 0
+  },
+  "unsigned": {
+   "planted": 348,
+   "found": 348,
+   "false": 0
+  },
+  "deck_gap": {
+   "planted": 349,
+   "found": 349,
+   "false": 0
+  },
+  "circular_cash": {
+   "planted": 323,
+   "found": 317,
+   "false": 0
+  }
+ }
+}
