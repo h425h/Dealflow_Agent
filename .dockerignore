@@ -1,0 +1,9 @@
+.git
+web
+data
+node_modules
+tests
+bench
+demo
+.env
+*.pyc

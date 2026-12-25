@@ -186,7 +186,7 @@ class Builder:
             self.truth.claimed += v
             return self.drop(reason, "(whole company)", v)
         if reason == "circular_cash":
-            invs = self.bill(c, self.contract(c, v, s), v, s, 3)
+            self.bill(c, self.contract(c, v, s), v, s, 3)
             self.claim(c, v)
             self.truth.paid += v
             self.truth.circular.append(c)
@@ -230,7 +230,7 @@ class Builder:
             return self.drop(reason, c, v - now)
         elif reason == "usage_peak":
             cid = self.contract(c, v, s, kind="usage")
-            level, d, last3 = v / 12, s, []
+            level, d = v / 12, s
             while d < first:
                 recent = d >= shift(first, -2)
                 net = round(level * (0.6 if recent else self.r.uniform(0.7, 1.0)), 2)

@@ -17,3 +17,14 @@ jobs:
       - run: python -m pytest -q
       - name: Planted-mistake benchmark
         run: python -m bench.run --cases 100
+  everything:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - run: pip install -e ".[agent,mcp,server,dev]" httpx
+      - run: ruff check tieout bench tests
+      - run: python -m pytest -q
+      - run: python -m tieout check demo/lintel
+      - run: docker build -t tieout . && docker run -d -p 8080:8080 tieout && sleep 6 && curl -fsS localhost:8080/ping
