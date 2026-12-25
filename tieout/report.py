@@ -115,12 +115,16 @@ def facts(r: Dict[str, Any]) -> Dict[str, Dict[str, Any]]:
         add(f"drop.{s['reason']}", s["amount"], money(s["amount"]), ", ".join(ev[:6]) + (" ..." if len(ev) > 6 else ""))
         add(f"drop.{s['reason']}.count", len({i["customer"] for i in s["items"]}),
             str(len({i["customer"] for i in s["items"]})), "customers affected")
+        add(f"drop.{s['reason']}.meaning", s["label"], s["meaning"], "Tieout's definition")
     unit = {"percent": lambda v: f"{v:g}%", "months": lambda v: f"{v:g} months", "count": lambda v: f"{v:g}", "money": money}
     for c in r["checks"]:
         fmt = unit.get(c["unit"], str)
         add(f"claim.{c['metric']}", c["claimed"], fmt(c["claimed"]), c["source"])
         if c["found"] is not None:
             add(f"found.{c['metric']}", c["found"], fmt(c["found"]), c["basis"])
+            add(f"found.{c['metric']}.basis", c["basis"], c["basis"], "Tieout's definition")
+        if c["looser_definition"]:
+            add(f"claim.{c['metric']}.looser", c["looser_definition"], c["looser_definition"], "Tieout's definition")
     for name, k, fmt in (("cash.balance", "balance", money), ("cash.burn", "burn", money),
                          ("cash.runway", "runway", unit["months"])):
         v = r["cash"].get(k)
