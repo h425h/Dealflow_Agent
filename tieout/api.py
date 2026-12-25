@@ -22,7 +22,6 @@ from pydantic import BaseModel, Field
 
 from . import __version__, agent
 from .ingest import NAMES, DataRoomError, load
-from .memo import founder_email
 from .report import analyse
 
 log = logging.getLogger("tieout")
@@ -114,8 +113,7 @@ def status():
 
 @app.post("/api/check")
 def check(room: Room):
-    r = report_for(room.files)
-    return {**r, "founder_questions": founder_email(r)}
+    return report_for(room.files)
 
 
 @app.post("/api/memo", dependencies=[Depends(spend)])
