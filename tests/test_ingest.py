@@ -58,3 +58,11 @@ def test_dates():
     assert add_months(date(2026, 1, 31), 1) == date(2026, 2, 28)
     with pytest.raises(ValueError):
         parse_date("2026-13-01")
+
+
+def test_a_near_twin_with_no_contract_is_not_merged_into_the_one_that_has_one():
+    meta = {"company.json": META, "contracts.csv": CON.replace("Alder", "Merino Roofing"), "invoices.csv": INV.replace("Alder", "Merino Roofing")}
+    both = load({**meta, "arr_schedule.csv": "customer,arr\nMerino Roofing,12000\nMerino Rooting,9000\n"})
+    assert [s.customer for s in both.schedule] == ["Merino Roofing", "Merino Rooting"] and not both.renamed
+    typo = load({**meta, "arr_schedule.csv": "customer,arr\nMerino Rooting,12000\n"})
+    assert typo.schedule[0].customer == "Merino Roofing" and typo.renamed == {"Merino Rooting": "Merino Roofing"}

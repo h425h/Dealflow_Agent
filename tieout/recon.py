@@ -15,7 +15,7 @@ from typing import Dict, List, Optional, Sequence
 
 from .model import BankLine, DataRoom, Invoice
 from .money import CENT, ZERO, cents
-from .names import best_match, payer
+from .names import Payers, payer
 
 EARLY = timedelta(days=10)          # deposits can land before the invoice date
 LATE = timedelta(days=400)
@@ -115,13 +115,15 @@ def reconcile(room: DataRoom) -> Reconciliation:
                        ("financing", "grant", "interest", "transfer", "tax")),
                       key=lambda b: (b.day, b.source.row))
     pending: List[BankLine] = []
+    lengths = sorted({len(ref) for ref in by_ref})
+    who = Payers(by_customer)
 
     # Pass 1: an invoice number on the bank line settles the question.
     for r in receipts:
         text = _norm(r.description)
-        hits = [inv for ref, inv in by_ref.items()
-                if ref in text and open_[inv.invoice_id] > ZERO
-                and not any(o != ref and ref in o and o in text for o in by_ref)]
+        refs = {text[k:k + n] for n in lengths for k in range(len(text) - n + 1)} & by_ref.keys()
+        hits = [by_ref[ref] for ref in refs if open_[by_ref[ref].invoice_id] > ZERO
+                and not any(o != ref and ref in o for o in refs)]       # INV-1001 is not INV-100
         left = r.amount
         for inv in sorted(hits, key=lambda i: (i.issued, i.invoice_id)):
             take = min(left, open_[inv.invoice_id])
@@ -137,7 +139,7 @@ def reconcile(room: DataRoom) -> Reconciliation:
     # Pass 2: payer name, then amount.
     leftover: List[BankLine] = []
     for r in pending:
-        customer, ambiguous = best_match(r.description, by_customer)
+        customer, ambiguous = who.find(r.description)
         if ambiguous:
             out.ambiguous.append(r)
             continue
@@ -180,8 +182,8 @@ def reconcile(room: DataRoom) -> Reconciliation:
     for _, rs in sorted(groups.items()):
         shared = None
         for r in rs:
-            who = {i.customer for i in fits(r)}
-            shared = who if shared is None else shared & who
+            mine = {i.customer for i in fits(r)}
+            shared = mine if shared is None else shared & mine
         only = next(iter(shared)) if shared and len(shared) == 1 else None
         for r in rs:
             opts = [i for i in fits(r) if i.customer == only] if only else fits(r)

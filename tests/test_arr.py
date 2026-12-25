@@ -119,3 +119,18 @@ def test_planted_mistakes_are_found_and_nothing_else_is(seed):
 @pytest.mark.parametrize("seed", range(700, 725))
 def test_on_untidy_files_we_may_say_too_little_but_never_too_much(seed):
     assert score(make(seed, messy=True))["error"] < 1
+
+
+def test_a_company_with_hundreds_of_customers_is_checked_in_seconds():
+    import itertools
+    import time
+
+    from bench.generate import FIRST, SECOND, Builder
+    b = Builder(5)
+    b.names = [f"{a}{n} {c}" for n in range(4) for a, c in itertools.product(FIRST, SECOND)][:420]
+    for _ in range(400):
+        b.good()
+    case = b.finish("Large")
+    started = time.perf_counter()
+    assert float(build_ladder(load(case.files)).paid) == case.truth.paid
+    assert time.perf_counter() - started < 5

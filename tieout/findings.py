@@ -13,7 +13,7 @@ from .arr import REASONS, Ladder
 from .metrics import Metrics
 from .model import DataRoom
 from .money import ZERO, cents
-from .names import best_match
+from .names import Payers
 from .recon import Reconciliation
 
 SEVERITY = ("high", "medium", "low")
@@ -61,7 +61,7 @@ def _names(names: List[str], most: int = 3) -> str:
 
 def circular_cash(room: DataRoom, recon: Reconciliation) -> List[Finding]:
     """Money that went out to a customer around the time it came in."""
-    customers = sorted({i.customer for i in room.invoices})
+    payees = Payers({i.customer for i in room.invoices})
     paid_in: Dict[str, List] = defaultdict(list)
     by_id = {i.invoice_id: i for i in room.invoices}
     for a in recon.allocations:
@@ -70,7 +70,7 @@ def circular_cash(room: DataRoom, recon: Reconciliation) -> List[Finding]:
     sent: Dict[str, List] = defaultdict(list)
     for b in room.bank:
         if b.amount < ZERO and b.category.lower() not in ("payroll", "tax", "financing"):
-            who, _ = best_match(b.description, customers, threshold=0.75)
+            who, _ = payees.find(b.description, threshold=0.75)
             if who:
                 sent[who].append(b)
     for who, lines in sorted(sent.items()):

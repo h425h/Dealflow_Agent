@@ -213,10 +213,15 @@ def _cost_category(raw: str) -> str:
 def _tidy(room: DataRoom) -> None:
     # One spelling per customer: the one on the contract.
     known = {c.customer for c in room.contracts}
-    same = link({i.customer for i in room.invoices} | {s.customer for s in room.schedule}, known)
-    room.invoices = [replace(i, customer=same.get(i.customer, i.customer)) for i in room.invoices]
-    room.schedule = [replace(s, customer=same.get(s.customer, s.customer)) for s in room.schedule]
-    room.renamed = {a: b for a, b in same.items() if key(a) != key(b)}
+    # If a file already uses the contract's spelling, a near miss beside it is someone else.
+    # Merging the two could hide a customer who has no contract at all.
+    for rows in ("invoices", "schedule"):
+        listed = {r.customer for r in getattr(room, rows)}
+        present = {key(c) for c in listed}
+        same = link(listed, known)
+        same = {a: b for a, b in same.items() if key(a) == key(b) or key(b) not in present}
+        setattr(room, rows, [replace(r, customer=same.get(r.customer, r.customer)) for r in getattr(room, rows)])
+        room.renamed.update({a: b for a, b in same.items() if key(a) != key(b)})
     seen: Dict[str, str] = {}
     unique = []
     for i in room.invoices:
