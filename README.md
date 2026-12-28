@@ -16,14 +16,15 @@ out every reason they gave, 1,084 in all. Each one was sorted by who could have 
 |---|---|---|---|---|
 | Blackbird | 86 | 46% | 24% | 30% |
 | Investible | 69 | 53% | 26% | 21% |
-| Airtree | 33 | 45% | 22% | 33% |
+| Airtree | 33 | 44% | 22% | 34% |
 | EVP | 29 | 34% | 40% | 26% |
 | Tidal | 20 | 50% | 20% | 30% |
-| AfterWork | 19 | 44% | 23% | 33% |
+| AfterWork | 19 | 44% | 24% | 32% |
 | Square Peg | 17 | 55% | 23% | 23% |
-| **All** | **273** | **47%** | **25%** | **28%** |
+| **All** | **273** | **47%** | **26%** | **28%** |
 
-**53% of the reasons were out of reach of any agent searching the web** (95% range 50% to 56%).
+**53% of the reasons were out of reach of any agent searching the web** (95% range 51% to 56%).
+Figures are rounded, so some rows add to 101%.
 
 Three notes say the firm passed first and invested later: Alloy, Qwilr and Directo. All three
 describe watching the founder, or staying in touch, in between.
@@ -82,10 +83,13 @@ claude mcp add eye-contact -- python -m eye_contact mcp   # from this folder
 
 - Firms write notes after the fact, and only about deals they did. This shows what they say
   mattered, not what predicted a good company.
-- Claude did the sorting. A blind re-sort of 100 reasons agreed 97% of the time, but Claude did
-  that too, so it shows consistency, not truth. A check by hand is still to come.
+- Claude did the sorting. A [second set of labels](eye_contact/data/second_labels.csv) on 50 random
+  reasons, made without seeing the first, matched 40 of them. On the question behind the headline,
+  public or not, it matched 46. It put 54% of the 50 out of public reach, against 50% the first time.
+- The line between company data and people is the softest. A customer reference, for example, could
+  sit on either side. Three labels were changed after the check.
 - 52 notes were read in full and 221 through their key passages. The public share came out close:
-  46% and 47%.
+  45% and 47%.
 - "Public" is generous. It means a page probably existed, not that an agent would have found it.
 - Blind-test models may have read about older deals in training, so the test starts with the
   newest.
