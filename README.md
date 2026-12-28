@@ -25,8 +25,8 @@ out every reason they gave, 1,084 in all. Each one was sorted by who could have 
 
 **53% of the reasons were out of reach of any agent searching the web** (95% range 50% to 56%).
 
-Four notes say the firm passed first and invested later: Alloy, Qwilr, Directo and TRENDii. All
-four describe watching the founder, or staying in touch, in between.
+Three notes say the firm passed first and invested later: Alloy, Qwilr and Directo. All three
+describe watching the founder, or staying in touch, in between.
 
 The [notes](eye_contact/data/notes.csv) and [reasons](eye_contact/data/reasons.csv) are in this
 repo, with a link to every note. The reasons are short descriptions in my words, not quotes.
