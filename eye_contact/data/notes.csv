@@ -1,0 +1,274 @@
+id,firm,company,round,knew_founders_first,passed_first,published,read,url
+N001,Blackbird,Marloo (seed extension),follow-on,no,no,2026-04-29,full,https://www.blackbird.vc/blog/announcing-marloos-10m-series-see
+N002,Blackbird,Marloo (day 0),first,yes,no,2025-09-12,full,https://www.blackbird.vc/blog/investing-at-day-0-of-marloo
+N003,Blackbird,Adora,first,yes,no,2026-02-11,full,https://www.blackbird.vc/blog/investment-notes-adora-seed
+N004,Blackbird,Alloy (pre-seed),first,yes,no,2025-09-24,full,https://www.blackbird.vc/blog/investment-notes-alloy
+N005,Blackbird,Clutch,first,no,no,2025-01-21,full,https://www.blackbird.vc/blog/investment-notes-clutch
+N006,Blackbird,Coherence Neuro,follow-on,no,no,2025-11-04,full,https://www.blackbird.vc/blog/investment-notes-coherence-neuro
+N007,Blackbird,Elyos,first,no,no,2026-01-19,full,https://www.blackbird.vc/blog/investment-notes-elyos
+N008,Blackbird,Enhance Labs,first,no,no,2025-09-30,full,https://www.blackbird.vc/blog/investment-notes-enhance-labs-pre-seed
+N009,Blackbird,Factor House,first,no,no,2025-02-20,full,https://www.blackbird.vc/blog/investment-notes-factor-house
+N010,Blackbird,Heidi (Series B),follow-on,no,no,2025-10-06,full,https://www.blackbird.vc/blog/investment-notes-heidi-health-series-b
+N011,Blackbird,Index,first,no,no,2025-02-12,full,https://www.blackbird.vc/blog/investment-notes-index
+N012,Blackbird,Ivo (Series B),follow-on,no,no,2026-01-21,full,https://www.blackbird.vc/blog/investment-notes-ivo-series-b
+N013,Blackbird,Lorikeet (2025 round),first,yes,no,2025-02-05,full,https://www.blackbird.vc/blog/investment-notes-lorikeet
+N014,Blackbird,NextWork,follow-on,no,no,2026-05-03,full,https://www.blackbird.vc/blog/investment-notes-nextwork
+N015,Blackbird,Remedy Robotics,follow-on,no,no,2025-10-13,full,https://www.blackbird.vc/blog/investment-notes-remedy-robotics
+N016,Blackbird,Springboards,first,no,no,2025-02-25,full,https://www.blackbird.vc/blog/investment-notes-springboards
+N017,Blackbird,Wield,first,yes,no,2026-12-15,full,https://www.blackbird.vc/blog/investment-notes-wields-us-13-6m-seed-round
+N018,Blackbird,Wonder Studios (follow-on),follow-on,no,no,2025-11-03,full,https://www.blackbird.vc/blog/investment-notes-wonder-studios
+N019,Blackbird,Wonder (pre-seed),first,yes,no,2025-04-15,full,https://www.blackbird.vc/blog/investment-notes-wonder
+N020,Blackbird,Superstat,first,yes,no,2026-07-29,full,https://www.blackbird.vc/blog/why-we-fell-for-the-founders-building-sports-data-layer-our-investment-in-superstat
+N021,Airtree,Constantinople,first,no,no,,full,https://www.airtree.vc/open-source-vc/building-the-bank-of-the-future-our-investment-in-constantinople
+N022,Airtree,Human,first,no,no,,full,https://www.airtree.vc/open-source-vc/building-the-future-of-personalised-healthcare-our-investment-in-human
+N023,Airtree,Milkrun,follow-on,yes,no,,full,https://www.airtree.vc/open-source-vc/flipping-the-grocery-game-our-investment-in-milkrun
+N024,Airtree,EQL,first,yes,no,,full,https://www.airtree.vc/open-source-vc/getting-products-into-the-hands-of-real-fans-our-investment-in-eql
+N025,Airtree,Secure Code Warrior,first,yes,no,,full,https://www.airtree.vc/open-source-vc/investing-in-lines-not-dots-our-investment-in-secure-code-warrior
+N026,Airtree,Joyous,first,yes,no,,full,https://www.airtree.vc/open-source-vc/its-never-too-early-to-talk-to-airtree-our-investment-in-joyous
+N027,Airtree,Fair Supply,first,no,no,,full,https://www.airtree.vc/open-source-vc/our-investment-in-fairsupply
+N028,Airtree,Hnry,first,yes,no,,full,https://www.airtree.vc/open-source-vc/our-investment-in-hnry
+N029,Airtree,CryptoTaxCalculator,first,no,no,,full,https://www.airtree.vc/open-source-vc/saving-you-from-your-crypto-tax-nightmare-our-investment-in-cryptotaxcalculator
+N030,Airtree,Delegate Connect,first,no,no,,full,https://www.airtree.vc/open-source-vc/the-future-of-events-our-investment-in-delegate-connect
+N031,Airtree,Linktree,first,no,no,,full,https://www.airtree.vc/open-source-vc/the-social-future-of-commerce-our-investment-in-linktree
+N032,Airtree,Reejig,first,no,no,,full,https://www.airtree.vc/open-source-vc/the-war-for-talent-our-investment-in-reejig
+N033,Airtree,Zepto,first,no,no,,full,https://www.airtree.vc/open-source-vc/transforming-the-payments-landscape-our-investment-in-zepto
+N034,Airtree,Mr Yum,follow-on,yes,no,,full,https://www.airtree.vc/open-source-vc/walking-the-walk-our-investment-in-mr-yum
+N035,Airtree,Snappr,first,no,no,,full,https://www.airtree.vc/open-source-vc/world-class-aussie-founders-our-investment-in-snappr
+N036,Square Peg,NexusMD,first,yes,no,2025-06-24,full,https://www.squarepeg.vc/blog/investment-note-nexusmd-a-6-3-million
+N037,Square Peg,Alloy (seed),first,yes,yes,2026-08-12,full,https://www.squarepeg.vc/blog/investment-notes-alloy-robotics
+N038,Square Peg,Byron,first,no,no,2026-05-27,full,https://www.squarepeg.vc/blog/investment-notes-byron-us-6-5m-seed
+N039,Square Peg,Cuttable,first,yes,no,2024-07-23,full,https://www.squarepeg.vc/blog/investment-notes-cuttable-au-5-5m-seed
+N040,Square Peg,Future Secure AI,first,no,no,2026-11-06,full,https://www.squarepeg.vc/blog/investment-notes-future-secure-ai
+N041,Square Peg,GoodWork.ai,first,no,no,2024-12-09,full,https://www.squarepeg.vc/blog/investment-notes-goodwork-ai-au-4m-seed
+N042,Square Peg,Limitless Labs,first,no,no,2026-06-16,full,https://www.squarepeg.vc/blog/investment-notes-limitless-labs-us-20m-series-a
+N043,Square Peg,Lorikeet (seed),first,yes,no,2024-10-04,full,https://www.squarepeg.vc/blog/investment-notes-lorikeet-us-5m-seed
+N044,Square Peg,Lounge,first,no,no,2023-11-09,full,https://www.squarepeg.vc/blog/investment-notes-lounge-au-4m-seed-round
+N045,Square Peg,Mindverse,first,no,no,2024-04-11,full,https://www.squarepeg.vc/blog/investment-notes-mindverse-us-5m-seed
+N046,Square Peg,Octen,first,no,no,2026-03-25,full,https://www.squarepeg.vc/blog/investment-notes-octen-us-10m-seed
+N047,Square Peg,Paper.id,first,no,no,2024-06-13,full,https://www.squarepeg.vc/blog/investment-notes-paper-id-series-b
+N048,Square Peg,Pintarnya,first,no,no,2025-08-25,full,https://www.squarepeg.vc/blog/investment-notes-pintarnya-us-16-7m-series-a-
+N049,Square Peg,Qodo,first,no,no,2024-09-30,full,https://www.squarepeg.vc/blog/investment-notes-qodo-us-40m-series-a
+N050,Square Peg,Source,first,no,no,2025-07-23,full,https://www.squarepeg.vc/blog/investment-notes-source-us-1-4m-pre-seed-2
+N051,Square Peg,Sumble,first,yes,no,2025-10-27,full,https://www.squarepeg.vc/blog/investment-notes-sumble-us-30-series-a
+N052,Square Peg,Alta,first,no,no,2026,full,https://www.squarepeg.vc/blog/investment-notes-alta
+N053,Airtree,Thematic,first,yes,no,,key passages,https://www.airtree.vc/open-source-vc/ai-driven-customer-insights-our-investment-in-thematic
+N054,Airtree,DroneDeploy,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/bringing-drones-to-every-job-site-our-investment-in-dronedeploy
+N055,Airtree,Flurosat,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/bringing-predictive-decision-support-to-the-paddock-our-investment-in-flurosat
+N056,Airtree,Zeta,follow-on,no,no,,key passages,https://www.airtree.vc/open-source-vc/building-the-crypto-derivatives-platform-of-tomorrow-our-investment-in-zeta
+N057,Airtree,Transcelestial,first,yes,no,,key passages,https://www.airtree.vc/open-source-vc/connecting-the-next-4-billion-our-investment-in-transcelestial
+N058,Airtree,Perx,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/engaging-patients-in-behavioural-change-our-investment-in-perx
+N059,Airtree,Mycelium,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/expanding-defi-our-investment-in-mycelium
+N060,Airtree,FrankieOne,first,yes,no,,key passages,https://www.airtree.vc/open-source-vc/fighting-financial-crime-our-investment-in-frankieone
+N061,Airtree,Prospa,follow-on,yes,no,,key passages,https://www.airtree.vc/open-source-vc/how-airtree-invested-in-prospas-25m-round-reveals-which-startups-get-cash
+N062,Airtree,MetaOptima,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/machine-learning-applied-to-melanoma-diagnosis-our-investment-in-metaoptima
+N063,Airtree,Earth AI,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/machine-learning-meets-mining-our-investment-in-earth-ai
+N064,Airtree,Brighte,first,yes,no,,key passages,https://www.airtree.vc/open-source-vc/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte
+N065,Airtree,Altered State Machine,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/making-nfts-smart-our-investment-in-altered-state-machine
+N066,Airtree,Qwilr,first,yes,yes,,key passages,https://www.airtree.vc/open-source-vc/reimagining-customer-communication-our-investment-in-qwilr
+N067,Airtree,A Cloud Guru,first,yes,no,,key passages,https://www.airtree.vc/open-source-vc/reskilling-for-the-digital-age-our-investment-in-a-cloud-guru
+N068,Airtree,Different,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/rethinking-property-management-our-investment-in-different
+N069,Airtree,Whispli,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/the-importance-of-authenticity-our-investment-in-whispli
+N070,Airtree,Huddle,first,no,no,,key passages,https://www.airtree.vc/open-source-vc/the-power-of-a-mission-driven-culture-our-investment-in-huddle
+N071,Tidal,Fair Supply,first,no,no,2023-07-28,key passages,https://www.tidalvc.com/blog/fairsupply-tidal-ventures-investment-reflection
+N072,Tidal,AIMon,first,no,no,2024-12-11,key passages,https://www.tidalvc.com/blog/investment-notes-aimon
+N073,Tidal,Asseti,first,no,no,2024-05-16,key passages,https://www.tidalvc.com/blog/investment-notes-asseti
+N074,Tidal,Blakthumb,first,no,no,2022-02-25,key passages,https://www.tidalvc.com/blog/investment-notes-blakthumb
+N075,Tidal,Checkbox,first,yes,no,2022-01-28,key passages,https://www.tidalvc.com/blog/investment-notes-checkbox
+N076,Tidal,Flagship,first,yes,no,2023-09-12,key passages,https://www.tidalvc.com/blog/investment-notes-flagship
+N077,Tidal,FrankieOne (seed to Series A),follow-on,no,no,2021-10-12,key passages,https://www.tidalvc.com/blog/investment-notes-frankieone-series-a
+N078,Tidal,Loopit,first,no,no,2022-06-27,key passages,https://www.tidalvc.com/blog/investment-notes-loopit
+N079,Tidal,MediScan AI,first,no,no,2025-06-30,key passages,https://www.tidalvc.com/blog/investment-notes-mediscan-ai
+N080,Tidal,Minikai,first,no,no,2025-02-11,key passages,https://www.tidalvc.com/blog/investment-notes-minikai
+N081,Tidal,Operata,first,no,no,2021-08-05,key passages,https://www.tidalvc.com/blog/investment-notes-operata
+N082,Tidal,Orkestra,follow-on,no,no,2023-10-24,key passages,https://www.tidalvc.com/blog/investment-notes-orkestra
+N083,Tidal,Refold,first,no,no,2025-08-13,key passages,https://www.tidalvc.com/blog/investment-notes-refold
+N084,Tidal,Renewtrak,first,yes,no,2021-10-29,key passages,https://www.tidalvc.com/blog/investment-notes-renewtrak
+N085,Tidal,SecurePII,first,no,no,2025-10-31,key passages,https://www.tidalvc.com/blog/investment-notes-securepii
+N086,Tidal,Shippit,follow-on,no,no,2020-12-18,key passages,https://www.tidalvc.com/blog/investment-notes-shippit-series-b
+N087,Tidal,Tendl,first,no,no,2025-02-25,key passages,https://www.tidalvc.com/blog/investment-notes-tendl
+N088,Tidal,TheLoops,first,no,no,2021-06-24,key passages,https://www.tidalvc.com/blog/investment-notes-theloops
+N089,Tidal,Upflowy,first,no,no,2020-10-18,key passages,https://www.tidalvc.com/blog/investment-notes-upflowy
+N090,Tidal,Vinyl,first,no,no,2025-08-19,key passages,https://www.tidalvc.com/blog/investment-notes-vinyl
+N091,Blackbird,Instant,first,no,no,2022-02-02,key passages,https://www.blackbird.vc/blog/investment-notes-instant
+N092,Blackbird,Kiki,first,no,no,2023-08-31,key passages,https://www.blackbird.vc/blog/investment-notes-kiki
+N093,Blackbird,Lexer,first,no,no,2021-02-25,key passages,https://www.blackbird.vc/blog/investment-notes-lexer
+N094,Blackbird,Marqo,follow-on,no,no,2023-09-06,key passages,https://www.blackbird.vc/blog/investment-notes-marqo-2
+N095,Blackbird,Mint Innovation,first,no,no,2021-09-21,key passages,https://www.blackbird.vc/blog/investment-notes-mint-innovation
+N096,Blackbird,MoreGoodDays,first,yes,no,2023-03-13,key passages,https://www.blackbird.vc/blog/investment-notes-moregooddays
+N097,Blackbird,Multitudes,first,no,no,2020-12-09,key passages,https://www.blackbird.vc/blog/investment-notes-multitudes
+N098,Blackbird,Nomad Atomics,first,no,no,2023-07-19,key passages,https://www.blackbird.vc/blog/investment-notes-nomad-atomics
+N099,Blackbird,AskNicely,first,no,no,2017-09-11,key passages,https://www.blackbird.vc/blog/investment-notes-on-asknicely
+N100,Blackbird,Gilmour Space (Series A),first,no,no,2017-08-09,key passages,https://www.blackbird.vc/blog/investment-notes-on-gilmour-space
+N101,Blackbird,Incodocs,first,no,no,2019-04-15,key passages,https://www.blackbird.vc/blog/investment-notes-on-incodocs
+N102,Blackbird,MOVUS,first,no,no,2018-04-04,key passages,https://www.blackbird.vc/blog/investment-notes-on-movus
+N103,Blackbird,One Future Football,first,no,no,2023-06-23,key passages,https://www.blackbird.vc/blog/investment-notes-one-future-football
+N104,Blackbird,Oscer,first,no,no,2021-08-27,key passages,https://www.blackbird.vc/blog/investment-notes-oscer
+N105,Blackbird,Ovira,first,yes,no,2020-03-12,key passages,https://www.blackbird.vc/blog/investment-notes-ovira
+N106,Blackbird,Partly,first,no,no,2020-10-13,key passages,https://www.blackbird.vc/blog/investment-notes-partly
+N107,Blackbird,PsiQuantum,first,no,no,2021-07-29,key passages,https://www.blackbird.vc/blog/investment-notes-psiquantum
+N108,Blackbird,Raine,first,yes,no,2019-07-02,key passages,https://www.blackbird.vc/blog/investment-notes-raine
+N109,Blackbird,Roborigger,first,no,no,2020-02-12,key passages,https://www.blackbird.vc/blog/investment-notes-roborigger
+N110,Blackbird,Sitemate,follow-on,yes,no,2022-08-15,key passages,https://www.blackbird.vc/blog/investment-notes-sitemate
+N111,Blackbird,Sonder,first,yes,no,2022-09-19,key passages,https://www.blackbird.vc/blog/investment-notes-sonder
+N112,Blackbird,Soul Aether,first,no,no,2022-10-11,key passages,https://www.blackbird.vc/blog/investment-notes-soul-aether
+N113,Blackbird,Spice AI,first,no,no,2022-09-16,key passages,https://www.blackbird.vc/blog/investment-notes-spice-ai
+N114,Blackbird,Sumday,first,no,no,2023-03-15,key passages,https://www.blackbird.vc/blog/investment-notes-sumday
+N115,Blackbird,SunDrive,follow-on,no,no,2020-10-17,key passages,https://www.blackbird.vc/blog/investment-notes-sundrive
+N116,Blackbird,Syenta,first,no,no,2022-12-20,key passages,https://www.blackbird.vc/blog/investment-notes-syenta
+N117,Blackbird,Vow,follow-on,no,no,2021-01-06,key passages,https://www.blackbird.vc/blog/investment-notes-vow
+N118,Blackbird,See-Mode,follow-on,no,no,2020-08-20,key passages,https://www.blackbird.vc/blog/investor-notes-see-mode
+N119,Blackbird,Earth AI,first,no,no,2017-09-04,key passages,https://www.blackbird.vc/blog/notes-on-our-latest-investment-earth-ai
+N120,Blackbird,Sunfed,first,no,no,2018-11-15,key passages,https://www.blackbird.vc/blog/our-investment-in-sunfed
+N121,Blackbird,Blinq,first,no,no,2022-08-01,key passages,https://www.blackbird.vc/blog/our-seed-investment-in-blinq
+N122,Blackbird,Fleet,first,no,no,2017-04-10,key passages,https://www.blackbird.vc/blog/the-dawn-of-a-new-australian-space-industry-we-just-invested-in-nano-satellite-startup-fleet
+N123,Blackbird,Tracksuit,first,no,no,2023-02-21,key passages,https://www.blackbird.vc/blog/title-investment-notes-tracksuit
+N124,Blackbird,Nura,first,no,no,2017-03-28,key passages,https://www.blackbird.vc/blog/were-investing-in-nura-headphones-that-make-music-even-more-personal
+N125,AfterWork,OwnHome (Series A),follow-on,no,no,2022-02-03,key passages,https://www.afterwork.vc/articles/doubling-down-ownhome
+N126,AfterWork,Avarni,first,no,no,2023-12-19,key passages,https://www.afterwork.vc/articles/investment-notes-avarni
+N127,AfterWork,Blakthumb,first,no,no,2022-04-11,key passages,https://www.afterwork.vc/articles/investment-notes-blakthumb
+N128,AfterWork,Functionly,first,no,no,2021-03-29,key passages,https://www.afterwork.vc/articles/investment-notes-functionly
+N129,AfterWork,Gridcog,first,no,no,2022-06-08,key passages,https://www.afterwork.vc/articles/investment-notes-gridcog
+N130,AfterWork,Lyka,first,no,no,2021-07-06,key passages,https://www.afterwork.vc/articles/investment-notes-lyka
+N131,AfterWork,Medoo,first,yes,no,2022-05-27,key passages,https://www.afterwork.vc/articles/investment-notes-medoo
+N132,AfterWork,OfferFit,first,no,no,2021-11-23,key passages,https://www.afterwork.vc/articles/investment-notes-offerfit
+N133,AfterWork,OwnHome (pre-seed),first,no,no,2021-11-08,key passages,https://www.afterwork.vc/articles/investment-notes-ownhome
+N134,AfterWork,PropHero,first,yes,no,2022-05-02,key passages,https://www.afterwork.vc/articles/investment-notes-prophero
+N135,AfterWork,Ripe Robotics,first,no,no,2021-10-07,key passages,https://www.afterwork.vc/articles/investment-notes-ripe-robotics
+N136,AfterWork,Samphire,first,no,no,2022-01-25,key passages,https://www.afterwork.vc/articles/investment-notes-samphire
+N137,AfterWork,Send,first,yes,no,2021-06-11,key passages,https://www.afterwork.vc/articles/investment-notes-send
+N138,AfterWork,Stropro,first,no,no,2022-04-29,key passages,https://www.afterwork.vc/articles/investment-notes-stropro
+N139,AfterWork,SwingVision,first,yes,no,2022-01-31,key passages,https://www.afterwork.vc/articles/investment-notes-swingvision
+N140,AfterWork,tikpay,first,no,no,2023-09-13,key passages,https://www.afterwork.vc/articles/investment-notes-tikpay
+N141,AfterWork,Tirtyl,first,no,no,2022-04-21,key passages,https://www.afterwork.vc/articles/investment-notes-tirtyl
+N142,AfterWork,Vitruvian,first,no,no,2021-03-22,key passages,https://www.afterwork.vc/articles/investment-notes-vitruvian
+N143,AfterWork,klikit,follow-on,no,no,2022-10-07,key passages,https://www.afterwork.vc/articles/klikit-investment-notes
+N144,Blackbird,Baseten (Series F),follow-on,no,no,2026-06-23,key passages,https://www.blackbird.vc/blog/baseten-the-whole-game
+N145,Blackbird,Eucalyptus,follow-on,no,no,2020-05-27,key passages,https://www.blackbird.vc/blog/blackbirds-series-a-investment-in-eucalyptus
+N146,Blackbird,Ao Air,first,no,no,2020-08-03,key passages,https://www.blackbird.vc/blog/investment-notes-ao-air
+N147,Blackbird,Aquila,first,yes,no,2023-06-29,key passages,https://www.blackbird.vc/blog/investment-notes-aquila
+N148,Blackbird,Atticus,first,no,no,2024-06-18,key passages,https://www.blackbird.vc/blog/investment-notes-atticus
+N149,Blackbird,Baseten (Series E),follow-on,yes,no,2026-02-18,key passages,https://www.blackbird.vc/blog/investment-notes-baseten-series-e
+N150,Blackbird,Carepatron (seed),follow-on,no,no,2023-08-30,key passages,https://www.blackbird.vc/blog/investment-notes-carepatron-2
+N151,Blackbird,Carepatron (pre-seed),first,no,no,2022-07-26,key passages,https://www.blackbird.vc/blog/investment-notes-carepatron
+N152,Blackbird,Carted,first,no,no,2021-05-04,key passages,https://www.blackbird.vc/blog/investment-notes-carted
+N153,Blackbird,Checkmate,first,no,no,2022-09-29,key passages,https://www.blackbird.vc/blog/investment-notes-checkmate
+N154,Blackbird,Clove,first,yes,no,2023-12-12,key passages,https://www.blackbird.vc/blog/investment-notes-clove
+N155,Blackbird,Cortical Labs,first,no,no,2020-04-02,key passages,https://www.blackbird.vc/blog/investment-notes-cortical-labs
+N156,Blackbird,Cotiss,first,no,no,2023-05-24,key passages,https://www.blackbird.vc/blog/investment-notes-cotiss
+N157,Blackbird,Cyble,first,no,no,2021-10-01,key passages,https://www.blackbird.vc/blog/investment-notes-cyble
+N158,Blackbird,Dovetail,first,no,no,2020-02-26,key passages,https://www.blackbird.vc/blog/investment-notes-dovetail
+N159,Blackbird,Edrolo,follow-on,yes,no,2022-06-08,key passages,https://www.blackbird.vc/blog/investment-notes-edrolo
+N160,Blackbird,EnergyBank,first,no,no,2021-10-21,key passages,https://www.blackbird.vc/blog/investment-notes-energybank
+N161,Blackbird,Excellent,first,no,no,2022-09-13,key passages,https://www.blackbird.vc/blog/investment-notes-excellent
+N162,Blackbird,Fable,first,yes,no,2019-12-12,key passages,https://www.blackbird.vc/blog/investment-notes-fable
+N163,Blackbird,First AML,first,no,no,2021-11-03,key passages,https://www.blackbird.vc/blog/investment-notes-first-aml
+N164,Blackbird,FL0,first,no,no,2021-07-06,key passages,https://www.blackbird.vc/blog/investment-notes-fl0
+N165,Blackbird,Forage,first,no,no,2021-08-23,key passages,https://www.blackbird.vc/blog/investment-notes-forage
+N166,Blackbird,Forte,first,no,no,2021-05-24,key passages,https://www.blackbird.vc/blog/investment-notes-forte
+N167,Blackbird,Foundry Lab,first,no,no,2021-11-30,key passages,https://www.blackbird.vc/blog/investment-notes-foundry-lab
+N168,Blackbird,Gilmour Space (Series E),follow-on,no,no,2026-01-20,key passages,https://www.blackbird.vc/blog/investment-notes-gilmour-space-series-e
+N169,Blackbird,Halter (Series D),follow-on,no,no,2025-06-23,key passages,https://www.blackbird.vc/blog/investment-notes-halter-series-d
+N170,Blackbird,Halter (Series E),follow-on,no,no,2026-03-25,key passages,https://www.blackbird.vc/blog/investment-notes-halter-series-e
+N171,Blackbird,Halter (Series F),follow-on,no,no,2026-12-15,key passages,https://www.blackbird.vc/blog/investment-notes-halter-series-f
+N172,Blackbird,Halter (Series B),first,no,no,2021-04-27,key passages,https://www.blackbird.vc/blog/investment-notes-halter
+N173,Blackbird,Halter (Series C),follow-on,no,no,2023-04-05,key passages,https://www.blackbird.vc/blog/investment-notes-halters-series-c
+N174,Blackbird,HIVERY,first,no,no,2020-08-10,key passages,https://www.blackbird.vc/blog/investment-notes-hivery
+N175,Blackbird,HYPR,first,yes,no,2022-11-28,key passages,https://www.blackbird.vc/blog/investment-notes-hypr
+N176,EVP,BlendAI,first,yes,no,2022-07-22,key passages,https://www.evp.com.au/post/investment-notes-blendai
+N177,EVP,Canibuild,first,no,no,2022-03-17,key passages,https://www.evp.com.au/post/investment-notes-canibuild
+N178,EVP,Deckard,first,no,no,2024-02-06,key passages,https://www.evp.com.au/post/investment-notes-deckard
+N179,EVP,Explorate,first,no,no,,key passages,https://www.evp.com.au/post/investment-notes-explorate
+N180,EVP,Particular Audience,first,yes,no,2021-12-16,key passages,https://www.evp.com.au/post/investment-notes-particular-audience
+N181,EVP,Practice Ignition (Series C),follow-on,no,no,2021-11-22,key passages,https://www.evp.com.au/post/investment-notes-practice-ignition-series-c
+N182,EVP,Programa,first,no,no,2023-11-27,key passages,https://www.evp.com.au/post/investment-notes-programa
+N183,EVP,Veridooh,first,no,no,2022-06-30,key passages,https://www.evp.com.au/post/investment-notes-veridooh
+N184,EVP,AutoGrab,first,no,no,2024-06-19,key passages,https://www.evp.com.au/post/investment-notes-why-we-invested-in-autograb
+N185,EVP,InvestorHub,first,no,no,2024-02-22,key passages,https://www.evp.com.au/post/investment-notes-why-we-invested-in-investor-hub
+N186,EVP,splose,first,no,no,2025-03-19,key passages,https://www.evp.com.au/post/investment-notes-why-we-invested-in-splose
+N187,EVP,Termina,first,no,no,2025-06-10,key passages,https://www.evp.com.au/post/investment-notes-why-we-invested-in-termina
+N188,EVP,Mutinex,first,yes,no,2023-07-05,key passages,https://www.evp.com.au/post/investment-notes-why
+N189,EVP,Zipline,first,yes,no,2021-12-06,key passages,https://www.evp.com.au/post/investment-notes-zipline-io
+N190,EVP,Intellischool,first,no,no,2022-11-21,key passages,https://www.evp.com.au/post/investor-notes-intellischool
+N191,EVP,CarClarity,first,yes,no,2021-10-08,key passages,https://www.evp.com.au/post/why-we-invested-in-carclarity
+N192,EVP,ClearCalcs (follow-on),follow-on,yes,no,2023-02-22,key passages,https://www.evp.com.au/post/why-we-invested-in-clearcalcs-again
+N193,EVP,ClearCalcs (first),first,yes,no,2021-11-24,key passages,https://www.evp.com.au/post/why-we-invested-in-clearcalcs
+N194,EVP,Coassemble,first,yes,no,2020-02-21,key passages,https://www.evp.com.au/post/why-we-invested-in-coassemble
+N195,EVP,CorePlan,first,no,no,2024-03-06,key passages,https://www.evp.com.au/post/why-we-invested-in-coreplan
+N196,EVP,EatClub,first,no,no,2019-07-25,key passages,https://www.evp.com.au/post/why-we-invested-in-eatclub
+N197,EVP,Funding.com.au,first,no,no,2019-12-10,key passages,https://www.evp.com.au/post/why-we-invested-in-funding-com-au
+N198,EVP,Hnry (follow-on),follow-on,yes,no,2021-07-22,key passages,https://www.evp.com.au/post/why-we-invested-in-hnry-again
+N199,EVP,Hnry (first),first,yes,no,2019-09-20,key passages,https://www.evp.com.au/post/why-we-invested-in-hnry
+N200,EVP,Lumary,first,no,no,2019-08-08,key passages,https://www.evp.com.au/post/why-we-invested-in-lumary
+N201,EVP,Mooven,first,no,no,2021-08-04,key passages,https://www.evp.com.au/post/why-we-invested-in-mooven
+N202,EVP,Nexl,first,no,no,2023-03-27,key passages,https://www.evp.com.au/post/why-we-invested-in-nexl
+N203,EVP,Servicely,first,no,no,2023-08-22,key passages,https://www.evp.com.au/post/why-we-invested-in-servicely-ai
+N204,EVP,SprintSuite,first,no,no,2025-08-20,key passages,https://www.evp.com.au/post/why-we-invested-in-sprintsuite
+N205,Investible,Factory.app,first,no,no,2023-10-23,key passages,https://www.investible.com/blog/factory-app-investment-notes
+N206,Investible,AEV Robotics,first,no,no,2020-04-06,key passages,https://www.investible.com/blog/investible-backs-aev-robotics
+N207,Investible,Effi,first,no,no,2021-02-15,key passages,https://www.investible.com/blog/investible-backs-effi
+N208,Investible,MerchantSpring,first,no,no,2020-05-17,key passages,https://www.investible.com/blog/investible-backs-merchantspring
+N209,Investible,Rental Heroes,first,no,no,2021-05-20,key passages,https://www.investible.com/blog/investible-backs-property-tech-ai-startup-rental-heroes
+N210,Investible,AirRobe,first,no,no,2020-10-12,key passages,https://www.investible.com/blog/investible-backs-retail-tech-startup-airrobe
+N211,Investible,WORK180,first,no,no,2019-08-01,key passages,https://www.investible.com/blog/investible-backs-work180
+N212,Investible,NEXL,first,no,no,2019-12-09,key passages,https://www.investible.com/blog/investible-invests-in-nexl
+N213,Investible,Apate.ai,first,yes,no,2025-08-25,key passages,https://www.investible.com/blog/investment-notes-apate-ai
+N214,Investible,Bspkl,first,no,no,2023-04-06,key passages,https://www.investible.com/blog/investment-notes-bspkl
+N215,Investible,Bygen (follow-on),follow-on,no,no,2025-06-06,key passages,https://www.investible.com/blog/investment-notes-bygen-2
+N216,Investible,Bygen (first),first,no,no,2024-04-16,key passages,https://www.investible.com/blog/investment-notes-bygen
+N217,Investible,CarbonHQ,first,no,no,2024-02-06,key passages,https://www.investible.com/blog/investment-notes-carbonhq
+N218,Investible,CIM,first,yes,no,2022-10-03,key passages,https://www.investible.com/blog/investment-notes-cim
+N219,Investible,Consultmed,first,no,no,2022-04-14,key passages,https://www.investible.com/blog/investment-notes-consultmed
+N220,Investible,CounterCurrent,first,no,no,2026-02-12,key passages,https://www.investible.com/blog/investment-notes-countercurrent
+N221,Investible,DataFarming,first,no,no,2022-11-01,key passages,https://www.investible.com/blog/investment-notes-datafarming
+N222,Investible,DeCarice,first,yes,no,2024-08-15,key passages,https://www.investible.com/blog/investment-notes-decarice
+N223,Investible,Digital Harvest,first,no,no,2022-06-29,key passages,https://www.investible.com/blog/investment-notes-digital-harvest
+N224,Investible,Directo,first,yes,yes,2022-04-04,key passages,https://www.investible.com/blog/investment-notes-directo
+N225,Investible,Earthodic,first,no,no,2023-05-31,key passages,https://www.investible.com/blog/investment-notes-earthodic
+N226,Investible,Esper Satellites,first,no,no,2025-03-06,key passages,https://www.investible.com/blog/investment-notes-esper-satellites
+N227,Investible,Evidentli,first,no,no,2023-04-13,key passages,https://www.investible.com/blog/investment-notes-evidentli
+N228,Investible,FlyORO,first,no,no,2024-01-10,key passages,https://www.investible.com/blog/investment-notes-flyoro
+N229,Investible,Fugu Carbon,first,no,no,2024-07-08,key passages,https://www.investible.com/blog/investment-notes-fugu-carbon
+N230,Investible,Gega Elements,first,yes,no,2025-10-23,key passages,https://www.investible.com/blog/investment-notes-gega-elements
+N231,Investible,Good Heat,first,no,no,2025-10-17,key passages,https://www.investible.com/blog/investment-notes-good-heat
+N232,Investible,Grw AI,first,yes,no,2024-12-04,key passages,https://www.investible.com/blog/investment-notes-grw-ai
+N233,Investible,Hachiko,first,no,no,2025-12-04,key passages,https://www.investible.com/blog/investment-notes-hachiko-lr1ab
+N234,Investible,Harvest B,first,yes,no,2025-02-16,key passages,https://www.investible.com/blog/investment-notes-harvest-b
+N235,Investible,Hatch,first,no,no,2024-02-19,key passages,https://www.investible.com/blog/investment-notes-hatch
+N236,Investible,Invest Inya Farmer,first,no,no,2023-03-23,key passages,https://www.investible.com/blog/investment-notes-invest-inya-farmer-iif
+N237,Investible,Kara Technologies,first,no,no,2022-11-07,key passages,https://www.investible.com/blog/investment-notes-kara-technologies
+N238,Investible,Kite Magnetics (follow-on),follow-on,no,no,2025-05-26,key passages,https://www.investible.com/blog/investment-notes-kite-magnetics-2
+N239,Investible,Kite Magnetics (first),first,no,no,2022-10-03,key passages,https://www.investible.com/blog/investment-notes-kite-magnetics
+N240,Investible,LIGR,follow-on,no,no,2021-08-31,key passages,https://www.investible.com/blog/investment-notes-ligr-pre-series-a
+N241,Investible,Lumonus,first,no,no,2026-03-04,key passages,https://www.investible.com/blog/investment-notes-lumonus
+N242,Investible,Mist,first,no,no,2023-12-14,key passages,https://www.investible.com/blog/investment-notes-mist
+N243,Investible,National Renewable Network,first,yes,no,2024-06-27,key passages,https://www.investible.com/blog/investment-notes-national-renewable-network-nrn
+N244,Investible,Next World,first,no,no,2023-04-26,key passages,https://www.investible.com/blog/investment-notes-next-world
+N245,Investible,Novalith,first,no,no,2023-04-17,key passages,https://www.investible.com/blog/investment-notes-novalith
+N246,Investible,Outlier Space,first,no,no,2026-07-29,key passages,https://www.investible.com/blog/investment-notes-outlier-space
+N247,Investible,Protos Labs,first,no,no,2023-04-26,key passages,https://www.investible.com/blog/investment-notes-protos-labs
+N248,Investible,Quantum Brilliance,first,yes,no,2021-09-23,key passages,https://www.investible.com/blog/investment-notes-quantum-brilliance
+N249,Investible,Rakamin,first,no,no,2023-05-18,key passages,https://www.investible.com/blog/investment-notes-rakamin
+N250,Investible,Renewable Metals,first,no,no,2023-10-04,key passages,https://www.investible.com/blog/investment-notes-renewable-metals
+N251,Investible,Restoplus,first,no,no,2023-04-21,key passages,https://www.investible.com/blog/investment-notes-restoplus
+N252,Investible,Seminal,first,no,no,2023-11-13,key passages,https://www.investible.com/blog/investment-notes-seminal
+N253,Investible,Shipeezi,first,no,no,2021-12-07,key passages,https://www.investible.com/blog/investment-notes-shipeezi
+N254,Investible,Sicona,first,no,no,2023-06-29,key passages,https://www.investible.com/blog/investment-notes-sicona-battery-technologies
+N255,Investible,Solar AI,first,no,no,2023-08-23,key passages,https://www.investible.com/blog/investment-notes-solar-ai
+N256,Investible,SoMin.ai,first,no,no,2022-08-17,key passages,https://www.investible.com/blog/investment-notes-somin-ai
+N257,Investible,SPEC Toolbox,first,yes,no,2026-01-14,key passages,https://www.investible.com/blog/investment-notes-spec-toolbox
+N258,Investible,Structure Pal,first,no,no,2023-08-30,key passages,https://www.investible.com/blog/investment-notes-structure-pal
+N259,Investible,Switchboard,first,no,no,2024-06-12,key passages,https://www.investible.com/blog/investment-notes-switchboard
+N260,Investible,Syenta,first,yes,no,2025-08-04,key passages,https://www.investible.com/blog/investment-notes-syenta
+N261,Investible,Tability,first,no,no,2024-03-26,key passages,https://www.investible.com/blog/investment-notes-tability
+N262,Investible,TeOra,first,no,no,2022-12-01,key passages,https://www.investible.com/blog/investment-notes-teora
+N263,Investible,Tictag,first,no,no,2022-07-01,key passages,https://www.investible.com/blog/investment-notes-tictag
+N264,Investible,Stables (Tiiik),first,no,no,2022-01-12,key passages,https://www.investible.com/blog/investment-notes-tiiik
+N265,Investible,tikpay,first,no,no,2023-09-13,key passages,https://www.investible.com/blog/investment-notes-tikpay
+N266,Investible,TRENDii,first,yes,yes,2022-09-26,key passages,https://www.investible.com/blog/investment-notes-trendii
+N267,Investible,Truescope,first,no,no,2022-02-28,key passages,https://www.investible.com/blog/investment-notes-truescope
+N268,Investible,Veyor,first,no,no,2024-04-23,key passages,https://www.investible.com/blog/investment-notes-veyor
+N269,Investible,Voltavate,first,no,no,2025-07-07,key passages,https://www.investible.com/blog/investment-notes-voltavate
+N270,Investible,VXB Aerospace,first,no,no,2024-11-11,key passages,https://www.investible.com/blog/investment-notes-vxb-aerospace
+N271,Investible,Xefco,first,no,no,2023-06-01,key passages,https://www.investible.com/blog/investment-notes-xefco
+N272,Investible,ZeroJet,first,no,no,2022-07-04,key passages,https://www.investible.com/blog/investment-notes-zerojet
+N273,Investible,Inspace XR,first,no,no,2019-09-02,key passages,https://www.investible.com/blog/the-ground-floor-why-we-invested-in-inspace-xr

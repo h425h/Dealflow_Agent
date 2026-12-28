@@ -1,0 +1,1085 @@
+note_id,firm,company,reason_id,reason,kind
+N001,Blackbird,Marloo (seed extension),N001-1,Growth of 40%+ a month for eleven months,company data
+N001,Blackbird,Marloo (seed extension),N001-2,"650+ advisory firms using it, no paid user lost to a competitor",company data
+N001,Blackbird,Marloo (seed extension),N001-3,Customers say it changed their working life,company data
+N001,Blackbird,Marloo (seed extension),N001-4,Speed of shipping new features off customer feedback,company data
+N001,Blackbird,Marloo (seed extension),N001-5,Founders' real empathy for financial advisers,people
+N001,Blackbird,Marloo (seed extension),N001-6,Advice is out of reach for most people and advisers are buried in admin,public
+N002,Blackbird,Marloo (day 0),N002-1,Had known Hardy for several years before he started,people
+N002,Blackbird,Marloo (day 0),N002-2,Could already have frank conversations with him from angel investing together,people
+N002,Blackbird,Marloo (day 0),N002-3,Hardy's record at Sharesies and Lightyear,public
+N002,Blackbird,Marloo (day 0),N002-4,Shak's record building a team at Sharesies,public
+N002,Blackbird,Marloo (day 0),N002-5,How the founders worked through the search for an idea,people
+N002,Blackbird,Marloo (day 0),N002-6,How quickly and resourcefully they moved,people
+N003,Blackbird,Adora,N003-1,Had seen Omar's work up close at Canva,people
+N003,Blackbird,Adora,N003-2,Nathan's engineering leadership at OneFlare and Amazon,public
+N003,Blackbird,Adora,N003-3,Founders lived the problem for a decade,public
+N003,Blackbird,Adora,N003-4,No tool shows a software team its whole product,public
+N003,Blackbird,Adora,N003-5,How customers react when they see the product,company data
+N003,Blackbird,Adora,N003-6,"Canva, Granola, Replit, Linktree and Notion are customers",public
+N004,Blackbird,Alloy (pre-seed),N004-1,Long admired Joe as an operator in the portfolio,people
+N004,Blackbird,Alloy (pre-seed),N004-2,"Joe's range across engineering, commercial and side businesses",public
+N004,Blackbird,Alloy (pre-seed),N004-3,Joe's curiosity and eagerness to learn,people
+N004,Blackbird,Alloy (pre-seed),N004-4,Physical AI is the next wave and robotics teams lack tooling,public
+N005,Blackbird,Clutch,N005-1,The feeling on meeting the founder,people
+N005,Blackbird,Clutch,N005-2,65M organic views,public
+N005,Blackbird,Clutch,N005-3,Units sold and sales growth,company data
+N005,Blackbird,Clutch,N005-4,Stocked in 470 Priceline stores,public
+N005,Blackbird,Clutch,N005-5,Patented formula,public
+N005,Blackbird,Clutch,N005-6,Two people did it alongside a full-time job,people
+N006,Blackbird,Coherence Neuro,N006-1,Finished implant prototype and animal study results,company data
+N006,Blackbird,Coherence Neuro,N006-2,"Partnerships with Stanford, Monash and IMEC",public
+N006,Blackbird,Coherence Neuro,N006-3,Disciplined use of capital,company data
+N006,Blackbird,Coherence Neuro,N006-4,Technical speed,company data
+N006,Blackbird,Coherence Neuro,N006-5,New senior hires,public
+N007,Blackbird,Elyos,N007-1,Large trades market still run on phone calls,public
+N007,Blackbird,Elyos,N007-2,"Founders' records at Goldman, UNA Brands, OVO, Bulb",public
+N007,Blackbird,Elyos,N007-3,"15+ customers, no churn, 95% satisfaction",company data
+N007,Blackbird,Elyos,N007-4,Whole team spends time in person with customers every week,people
+N007,Blackbird,Elyos,N007-5,Speed of shipping,company data
+N008,Blackbird,Enhance Labs,N008-1,Rapid progress through several product versions,company data
+N008,Blackbird,Enhance Labs,N008-2,"Founders' records at Amazon, Google and Attract.ai",public
+N008,Blackbird,Enhance Labs,N008-3,Real-time agents on a laptop are only now possible,public
+N008,Blackbird,Enhance Labs,N008-4,Data that could compound into a moat,company data
+N008,Blackbird,Enhance Labs,N008-5,"Speed, conviction and ambition of the founders",people
+N009,Blackbird,Factor House,N009-1,"US$1M revenue with five staff, growing 90% a year",company data
+N009,Blackbird,Factor House,N009-2,Customer list and monthly active users,company data
+N009,Blackbird,Factor House,N009-3,Airwallex reference: nothing else loved this much,company data
+N009,Blackbird,Factor House,N009-4,Derek's standing as an engineer,public
+N009,Blackbird,Factor House,N009-5,"Kylie's trust in technical communities, which helps hiring",people
+N009,Blackbird,Factor House,N009-6,Most large companies run Kafka,public
+N010,Blackbird,Heidi (Series B),N010-1,Growth ahead of the most bullish forecasts,company data
+N010,Blackbird,Heidi (Series B),N010-2,Two million consultations a week,company data
+N010,Blackbird,Heidi (Series B),N010-3,Beat incumbents once frontline doctors pushed for it,company data
+N010,Blackbird,Heidi (Series B),N010-4,Hour a day saved per clinician,company data
+N010,Blackbird,Heidi (Series B),N010-5,Product expanding from notes into tasks,company data
+N011,Blackbird,Index,N011-1,Founders' records at Canva and Atlassian,public
+N011,Blackbird,Index,N011-2,Their deep feel for how good products are built,people
+N011,Blackbird,Index,N011-3,Planning tools at large companies are poor,public
+N011,Blackbird,Index,N011-4,Y Combinator,public
+N012,Blackbird,Ivo (Series B),N012-1,ARR up 500% since the last round,company data
+N012,Blackbird,Ivo (Series B),N012-2,Wins head-to-head trials against funded rivals,company data
+N012,Blackbird,Ivo (Series B),N012-3,"Uber, Shopify, Atlassian, Reddit and Canva as customers",public
+N012,Blackbird,Ivo (Series B),N012-4,Accuracy of the product,company data
+N012,Blackbird,Ivo (Series B),N012-5,Three major products shipped in a year,company data
+N012,Blackbird,Ivo (Series B),N012-6,Founders' mix of product vision and execution,people
+N013,Blackbird,Lorikeet (2025 round),N013-1,Enterprise AI is about to be adopted,public
+N013,Blackbird,Lorikeet (2025 round),N013-2,Support is a huge cost AI can take on,public
+N013,Blackbird,Lorikeet (2025 round),N013-3,Founders' records at Stripe and Google Brain,public
+N013,Blackbird,Lorikeet (2025 round),N013-4,Founders attract great people,people
+N013,Blackbird,Lorikeet (2025 round),N013-5,Handles the hard tickets rivals avoid,company data
+N013,Blackbird,Lorikeet (2025 round),N013-6,Watched it take on 40% of Eucalyptus's complex tickets,company data
+N014,Blackbird,NextWork,N014-1,"190,000 learners in 190+ countries",public
+N014,Blackbird,NextWork,N014-2,Credentials are losing their signal,public
+N014,Blackbird,NextWork,N014-3,Conviction in Amber and how clearly she sets out a 30-year vision,people
+N014,Blackbird,NextWork,N014-4,Her ability to attract and inspire people,people
+N014,Blackbird,NextWork,N014-5,Team culture strong enough to move the company to Austin,people
+N015,Blackbird,Remedy Robotics,N015-1,Few stroke patients can reach the treatment,public
+N015,Blackbird,Remedy Robotics,N015-2,Founders' records in surgery and robotics,public
+N015,Blackbird,Remedy Robotics,N015-3,Ambition and motivation of the founders,people
+N015,Blackbird,Remedy Robotics,N015-4,First remote procedures completed in Toronto,public
+N015,Blackbird,Remedy Robotics,N015-5,Speed from garage prototype to patients,company data
+N016,Blackbird,Springboards,N016-1,120+ agency partners,company data
+N016,Blackbird,Springboards,N016-2,Customers say it helps them find ideas,company data
+N016,Blackbird,Springboards,N016-3,More varied output than the big models,company data
+N016,Blackbird,Springboards,N016-4,Users get around procurement to use it,company data
+N016,Blackbird,Springboards,N016-5,Founders' whole careers in agencies,public
+N016,Blackbird,Springboards,N016-6,Fit of the CTO with the vision,people
+N017,Blackbird,Wield,N017-1,Watched the founders build Canva's growth engine,people
+N017,Blackbird,Wield,N017-2,Few companies can afford to build this themselves,public
+N017,Blackbird,Wield,N017-3,How clearly they explained the problem in early conversations,people
+N017,Blackbird,Wield,N017-4,AI makes pricing change faster and matter more,public
+N018,Blackbird,Wonder Studios (follow-on),N018-1,"Work for BBC, Sky and Lewis Capaldi",public
+N018,Blackbird,Wonder Studios (follow-on),N018-2,Original series with 1.5M views,public
+N018,Blackbird,Wonder Studios (follow-on),N018-3,AI is making production cheap,public
+N018,Blackbird,Wonder Studios (follow-on),N018-4,StoryEngine product plan,company data
+N019,Blackbird,Wonder (pre-seed),N019-1,Had known Xavier since a 2015 Startmate cohort,people
+N019,Blackbird,Wonder (pre-seed),N019-2,Xavier's record at Deliveroo and Turo,public
+N019,Blackbird,Wonder (pre-seed),N019-3,Justin's film career and AI film festival,public
+N019,Blackbird,Wonder (pre-seed),N019-4,AI video tools are not ready for enterprise work,public
+N019,Blackbird,Wonder (pre-seed),N019-5,Xavier's hustle,people
+N020,Blackbird,Superstat,N020-1,Most grassroots games are filmed but never measured,public
+N020,Blackbird,Superstat,N020-2,Computer vision and compute costs just became good enough,public
+N020,Blackbird,Superstat,N020-3,"2,363 games and 5,135 monthly users in sixteen weeks",company data
+N020,Blackbird,Superstat,N020-4,Eleven months of watching the ambition grow,people
+N020,Blackbird,Superstat,N020-5,How much the team learned in ten weeks,people
+N020,Blackbird,Superstat,N020-6,What each founder gave up to do it,people
+N020,Blackbird,Superstat,N020-7,The team could not wait to work with them,people
+N021,Airtree,Constantinople,N021-1,Banks spend heavily on manual operations,public
+N021,Airtree,Constantinople,N021-2,Founders' decades in banking,public
+N021,Airtree,Constantinople,N021-3,First customer deal worth tens of millions a year,company data
+N021,Airtree,Constantinople,N021-4,Complexity of the build is itself a moat,public
+N021,Airtree,Constantinople,N021-5,Quality of the wider team,public
+N022,Airtree,Human,N022-1,One in three people live with a chronic condition,public
+N022,Airtree,Human,N022-2,Founders' motivation and passion,people
+N022,Airtree,Human,N022-3,Medical advisers who gave time after a cold email,people
+N022,Airtree,Human,N022-4,Values set from the first day,people
+N023,Airtree,Milkrun,N023-1,$122bn grocery market with slow incumbents,public
+N023,Airtree,Milkrun,N023-2,Room for better unit economics,public
+N023,Airtree,Milkrun,N023-3,Had known Dany for years through Koala,people
+N023,Airtree,Milkrun,N023-4,Dany's record building a consumer brand,public
+N023,Airtree,Milkrun,N023-5,Dany draws people in and tells the story well,people
+N023,Airtree,Milkrun,N023-6,Pace and intensity of the team,people
+N023,Airtree,Milkrun,N023-7,Growth and customer feedback,company data
+N024,Airtree,EQL,N024-1,Streetwear market and hype drops,public
+N024,Airtree,EQL,N024-2,Rigour of the infrastructure,company data
+N024,Airtree,EQL,N024-3,46 launches run and a key retailer signed,company data
+N024,Airtree,EQL,N024-4,Had known the founders since they were at Google,people
+N024,Airtree,EQL,N024-5,What they could go on to achieve,people
+N024,Airtree,EQL,N024-6,Trust in retailers is falling,public
+N025,Airtree,Secure Code Warrior,N025-1,Twelve months getting to know the team,people
+N025,Airtree,Secure Code Warrior,N025-2,Security is moving to developers,public
+N025,Airtree,Secure Code Warrior,N025-3,Fastest growing in the sector they had seen,company data
+N025,Airtree,Secure Code Warrior,N025-4,"Blue-chip clients, most revenue from Europe and the US",company data
+N026,Airtree,Joyous,N026-1,Had known Mike for years,people
+N026,Airtree,Joyous,N026-2,Mike's earlier exit,public
+N026,Airtree,Joyous,N026-3,Desire to build something of consequence,people
+N026,Airtree,Joyous,N026-4,Roadmap and prototypes,company data
+N026,Airtree,Joyous,N026-5,HR software ignores people without desks,public
+N027,Airtree,Fair Supply,N027-1,Reporting rules make the data urgent,public
+N027,Airtree,Fair Supply,N027-2,Founders' complementary expertise,public
+N027,Airtree,Fair Supply,N027-3,Founders' insight into the problem,people
+N028,Airtree,Hnry,N028-1,"Word of mouth growth, retention and unit economics",company data
+N028,Airtree,Hnry,N028-2,Largest accountancy firm in NZ,public
+N028,Airtree,Hnry,N028-3,"Did what they said they would, every catch-up",people
+N028,Airtree,Hnry,N028-4,How fast the team works,people
+N028,Airtree,Hnry,N028-5,Command of every metric in board packs,company data
+N028,Airtree,Hnry,N028-6,Large market of sole traders,public
+N029,Airtree,CryptoTaxCalculator,N029-1,Crypto ownership and tax rules are growing,public
+N029,Airtree,CryptoTaxCalculator,N029-2,Tested rivals and found them partial,company data
+N029,Airtree,CryptoTaxCalculator,N029-3,"Revenue up 1,700%",company data
+N029,Airtree,CryptoTaxCalculator,N029-4,Founders' earlier crypto products,public
+N029,Airtree,CryptoTaxCalculator,N029-5,Global mindset and very large goals,people
+N030,Airtree,Delegate Connect,N030-1,Events moved online,public
+N030,Airtree,Delegate Connect,N030-2,100+ clients,company data
+N030,Airtree,Delegate Connect,N030-3,Customer references among the best they had heard,company data
+N030,Airtree,Delegate Connect,N030-4,Founders' 20+ years in events,public
+N031,Airtree,Linktree,N031-1,"8M users, 25,000 new a day",public
+N031,Airtree,Linktree,N031-2,Commerce is moving to creators,public
+N031,Airtree,Linktree,N031-3,Depth of the founders' product thinking,people
+N031,Airtree,Linktree,N031-4,Roadmap they had seen,company data
+N032,Airtree,Reejig,N032-1,War for talent,public
+N032,Airtree,Reejig,N032-2,No churn and high net revenue retention,company data
+N032,Airtree,Reejig,N032-3,Customer interviews call it a game changer,company data
+N032,Airtree,Reejig,N032-4,Founder felt the problem in her last job,public
+N032,Airtree,Reejig,N032-5,Her obsession with the problem,people
+N033,Airtree,Zepto,N033-1,Real-time payments will replace old bank transfers,public
+N033,Airtree,Zepto,N033-2,First to connect directly and hold open-banking accreditation,public
+N033,Airtree,Zepto,N033-3,Billions moved each month,company data
+N033,Airtree,Zepto,N033-4,Founders built it for their own problem,public
+N033,Airtree,Zepto,N033-5,Experienced hires around them,public
+N034,Airtree,Mr Yum,N034-1,Flew to the US mid-Covid to open the office,people
+N034,Airtree,Mr Yum,N034-2,Over a year watching them live their values,people
+N034,Airtree,Mr Yum,N034-3,Kept the culture while growing the team tenfold,people
+N034,Airtree,Mr Yum,N034-4,Customer and employee satisfaction,company data
+N034,Airtree,Mr Yum,N034-5,Ordering by phone became normal,public
+N034,Airtree,Mr Yum,N034-6,Growth by word of mouth,company data
+N034,Airtree,Mr Yum,N034-7,Ships ahead of competitors,company data
+N035,Airtree,Snappr,N035-1,$30bn fragmented market,public
+N035,Airtree,Snappr,N035-2,"Intellect, connection to the problem and growth mindset",people
+N035,Airtree,Snappr,N035-3,Founders' earlier startup,public
+N035,Airtree,Snappr,N035-4,Early growth,company data
+N036,Square Peg,NexusMD,N036-1,Saves emergency doctors a third of their time,company data
+N036,Square Peg,NexusMD,N036-2,Hospitals are short of staff and ready for AI,public
+N036,Square Peg,NexusMD,N036-3,"Mike's record, including a sale to ByteDance",public
+N036,Square Peg,NexusMD,N036-4,Speed and work ethic seen over a year of meetings,people
+N036,Square Peg,NexusMD,N036-5,Several emergency departments already using it,company data
+N037,Square Peg,Alloy (seed),N037-1,Robots now produce more failure data than teams can check,public
+N037,Square Peg,Alloy (seed),N037-2,Funding and hardware costs are moving the right way,public
+N037,Square Peg,Alloy (seed),N037-3,Customer results at Advanced Navigation and DroneForge,company data
+N037,Square Peg,Alloy (seed),N037-4,Joe's record at Atlassian and Eucalyptus,public
+N037,Square Peg,Alloy (seed),N037-5,Watched him go deeper after passing at pre-seed,people
+N037,Square Peg,Alloy (seed),N037-6,Trusted founders and investors kept vouching for him,people
+N037,Square Peg,Alloy (seed),N037-7,Depth he showed every time they pushed him,people
+N038,Square Peg,Byron,N038-1,Accountants are short and business tax is hard to automate,public
+N038,Square Peg,Byron,N038-2,Founders' and team's background in AI and accounting,public
+N038,Square Peg,Byron,N038-3,"Something special on the first Zoom, then flew to meet them",people
+N038,Square Peg,Byron,N038-4,Design partners,company data
+N038,Square Peg,Byron,N038-5,"Source-linked, checkable output",company data
+N039,Square Peg,Cuttable,N039-1,Brands need far more ads than agencies can make,public
+N039,Square Peg,Cuttable,N039-2,"Founders' records, including A Cloud Guru",public
+N039,Square Peg,Cuttable,N039-3,Growth from one client to major brands,company data
+N039,Square Peg,Cuttable,N039-4,Had known Sam for years and spent a year with the team,people
+N039,Square Peg,Cuttable,N039-5,Grit and focus,people
+N040,Square Peg,Future Secure AI,N040-1,Enterprises bought AI and few have put it to work,public
+N040,Square Peg,Future Secure AI,N040-2,No one group solves it end to end,public
+N040,Square Peg,Future Secure AI,N040-3,"Founders' careers at McKinsey, CSIRO and Macquarie",public
+N040,Square Peg,Future Secure AI,N040-4,Executives trust them to own the outcome,people
+N040,Square Peg,Future Secure AI,N040-5,Growing set of proof points,company data
+N041,Square Peg,GoodWork.ai,N041-1,What retailers say their current tools cannot do,company data
+N041,Square Peg,GoodWork.ai,N041-2,Founders' records at BCG in retail and data,public
+N041,Square Peg,GoodWork.ai,N041-3,Large retailers as design partners,company data
+N041,Square Peg,GoodWork.ai,N041-4,Weekly progress of the models,company data
+N042,Square Peg,Limitless Labs,N042-1,Skilled programmers are retiring as demand grows,public
+N042,Square Peg,Limitless Labs,N042-2,Models that reason about shape and physics are new,public
+N042,Square Peg,Limitless Labs,N042-3,Founders' background in Unit 81 and research,public
+N042,Square Peg,Limitless Labs,N042-4,They sell in the buyer's own language,people
+N042,Square Peg,Limitless Labs,N042-5,Demanding manufacturers trusted them early,company data
+N042,Square Peg,Limitless Labs,N042-6,Data that does not exist online,company data
+N043,Square Peg,Lorikeet (seed),N043-1,Steve's and Jamie's careers,public
+N043,Square Peg,Lorikeet (seed),N043-2,Steve's intellect and ambition in the first conversations,people
+N043,Square Peg,Lorikeet (seed),N043-3,People who had worked with him all spoke highly,people
+N043,Square Peg,Lorikeet (seed),N043-4,Speed since the company was formed,people
+N043,Square Peg,Lorikeet (seed),N043-5,Customer satisfaction and wins in competitive tenders,company data
+N043,Square Peg,Lorikeet (seed),N043-6,Support costs up to 15% of revenue,public
+N043,Square Peg,Lorikeet (seed),N043-7,Calibre of early hires,public
+N044,Square Peg,Lounge,N044-1,Young people are leaving Facebook,public
+N044,Square Peg,Lounge,N044-2,Thoughtfulness about growth and team,people
+N044,Square Peg,Lounge,N044-3,Founders' records at BCG and Oxford,public
+N045,Square Peg,Mindverse,N045-1,AI is moving from general to personal,public
+N045,Square Peg,Mindverse,N045-2,"Founders' records at Meta, Alibaba and TikTok",public
+N045,Square Peg,Mindverse,N045-3,Early product speed,company data
+N046,Square Peg,Octen,N046-1,Agents search differently from people,public
+N046,Square Peg,Octen,N046-2,Kuan's decade in search at Alibaba and Baidu,public
+N046,Square Peg,Octen,N046-3,Team from leading AI labs,public
+N046,Square Peg,Octen,N046-4,Topped a public embedding leaderboard,public
+N046,Square Peg,Octen,N046-5,Speed and scale of the engine,company data
+N047,Square Peg,Paper.id,N047-1,60M small businesses and slow invoices,public
+N047,Square Peg,Paper.id,N047-2,Founders lived the problem,public
+N047,Square Peg,Paper.id,N047-3,"600,000 businesses served",public
+N047,Square Peg,Paper.id,N047-4,"Partnerships with Visa, Bank BRI and the Mint",public
+N048,Square Peg,Pintarnya,N048-1,Workers locked out of jobs and credit,public
+N048,Square Peg,Pintarnya,N048-2,"10M users and 40,000 employers",public
+N048,Square Peg,Pintarnya,N048-3,"Founders' records at Traveloka, BCG and KKR",public
+N048,Square Peg,Pintarnya,N048-4,Genuine understanding of workers from the first conversation,people
+N049,Square Peg,Qodo,N049-1,AI is reshaping software development,public
+N049,Square Peg,Qodo,N049-2,"Founders' records, including a sale to Alibaba",public
+N049,Square Peg,Qodo,N049-3,About 1M downloads,public
+N049,Square Peg,Qodo,N049-4,Enterprise traction,company data
+N049,Square Peg,Qodo,N049-5,Large developer markets have room for several winners,public
+N049,Square Peg,Qodo,N049-6,Clear strategy for a crowded field,people
+N050,Square Peg,Source,N050-1,Small retailers still buy by phone and paper,public
+N050,Square Peg,Source,N050-2,Liam's early projects and competition win,public
+N050,Square Peg,Source,N050-3,First-principles thinking when they met him,people
+N050,Square Peg,Source,N050-4,Confidence he will adapt as the business changes,people
+N050,Square Peg,Source,N050-5,Hours of admin saved,company data
+N051,Square Peg,Sumble,N051-1,Sales data goes stale,public
+N051,Square Peg,Sumble,N051-2,Founders built and sold Kaggle,public
+N051,Square Peg,Sumble,N051-3,"Snowflake, Figma and Wiz are customers",public
+N051,Square Peg,Sumble,N051-4,Had known Anthony for more than a decade,people
+N051,Square Peg,Sumble,N051-5,Interest from new kinds of buyers,company data
+N052,Square Peg,Alta,N052-1,Institutions have no chain they can use,public
+N052,Square Peg,Alta,N052-2,New US stablecoin law,public
+N052,Square Peg,Alta,N052-3,"Founders' records at Ren, QDX and Meta",public
+N052,Square Peg,Alta,N052-4,Airwallex as first design partner,company data
+N052,Square Peg,Alta,N052-5,Drive and clear view of what success takes,people
+N053,Airtree,Thematic,N053-1,Followed the company for months before investing,people
+N053,Airtree,Thematic,N053-2,Founder's PhD work in language technology,public
+N053,Airtree,Thematic,N053-3,Founder showed she knew the space better than they did,people
+N053,Airtree,Thematic,N053-4,Companies need to understand customer feedback,public
+N054,Airtree,DroneDeploy,N054-1,Largest cloud drone data platform,public
+N054,Airtree,DroneDeploy,N054-2,"Mining, farming and building are a third of the economy",public
+N054,Airtree,DroneDeploy,N054-3,Obsession with product,people
+N055,Airtree,Flurosat,N055-1,Farming is a national strength,public
+N055,Airtree,Flurosat,N055-2,Founder led 370 people at nineteen,public
+N055,Airtree,Flurosat,N055-3,Hustled into key industry partnerships,people
+N055,Airtree,Flurosat,N055-4,Technology proven across crops and seasons,company data
+N056,Airtree,Zeta,N056-1,Solana is fast and cheap,public
+N056,Airtree,Zeta,N056-2,Founders are former traders and platform engineers,public
+N056,Airtree,Zeta,N056-3,Impressed by their ability to build,people
+N056,Airtree,Zeta,N056-4,Community growing around them,public
+N057,Airtree,Transcelestial,N057-1,Knew the founders before the company existed,people
+N057,Airtree,Transcelestial,N057-2,Founders' engineering and photonics backgrounds,public
+N057,Airtree,Transcelestial,N057-3,Extremely large market,public
+N057,Airtree,Transcelestial,N057-4,Early interest from SK Telecom and Facebook,company data
+N057,Airtree,Transcelestial,N057-5,Hustle and smarts to go after it,people
+N058,Airtree,Perx,N058-1,Resilience over five hard years,people
+N058,Airtree,Perx,N058-2,Clinical and commercial results,company data
+N058,Airtree,Perx,N058-3,Sceptical customers signed and expanded,company data
+N059,Airtree,Mycelium,N059-1,Crypto lending lacks a reputation layer,public
+N059,Airtree,Mycelium,N059-2,Team's earlier crypto projects,public
+N059,Airtree,Mycelium,N059-3,Blown away by every conversation,people
+N060,Airtree,FrankieOne,N060-1,Every customer they called said the same good things,company data
+N060,Airtree,FrankieOne,N060-2,Had known the founder for three years,people
+N060,Airtree,FrankieOne,N060-3,Unreasonably big goals,people
+N060,Airtree,FrankieOne,N060-4,Speed and willingness to listen to customers,people
+N060,Airtree,FrankieOne,N060-5,Law requires identity checks,public
+N061,Airtree,Prospa,N061-1,Small business lending is large and complex,public
+N061,Airtree,Prospa,N061-2,Single-minded focus on customers' problems,people
+N061,Airtree,Prospa,N061-3,Watched them grow as leaders over two years,people
+N061,Airtree,Prospa,N061-4,The leading brand will take most of the market,public
+N062,Airtree,MetaOptima,N062-1,Searched the world and found them clearly ahead,public
+N062,Airtree,MetaOptima,N062-2,Founders' PhDs in AI,public
+N062,Airtree,MetaOptima,N062-3,Product fits into doctors' work,company data
+N062,Airtree,MetaOptima,N062-4,AI is improving diagnosis,public
+N063,Airtree,Earth AI,N063-1,Mining is a national strength,public
+N063,Airtree,Earth AI,N063-2,Predictions improve as customers add data,company data
+N063,Airtree,Earth AI,N063-3,Founder's research in geoscience,public
+N064,Airtree,Brighte,N064-1,Got to know the founder over several years,people
+N064,Airtree,Brighte,N064-2,Watched her attract an exceptional team,people
+N064,Airtree,Brighte,N064-3,Raised over $30M in debt funding,public
+N064,Airtree,Brighte,N064-4,Got many parties to work together,people
+N064,Airtree,Brighte,N064-5,Home energy upgrades are expensive upfront,public
+N065,Airtree,Altered State Machine,N065-1,NFT trading grew about 400 times,public
+N065,Airtree,Altered State Machine,N065-2,NFTs can do more than art,public
+N065,Airtree,Altered State Machine,N065-3,Founders have the traits they look for,people
+N066,Airtree,Qwilr,N066-1,Followed the team for years after passing on the seed round,people
+N066,Airtree,Qwilr,N066-2,Founders kept them updated and delivered,people
+N066,Airtree,Qwilr,N066-3,Met every team member to judge the culture,people
+N066,Airtree,Qwilr,N066-4,Documents spread the product by themselves,company data
+N066,Airtree,Qwilr,N066-5,Sales documents have not changed in decades,public
+N067,Airtree,A Cloud Guru,N067-1,Got to know the founders over a couple of years,people
+N067,Airtree,A Cloud Guru,N067-2,Heads-down builders,people
+N067,Airtree,A Cloud Guru,N067-3,One of the fastest growing subscription businesses they had seen,company data
+N067,Airtree,A Cloud Guru,N067-4,Cloud and reskilling tailwinds,public
+N067,Airtree,A Cloud Guru,N067-5,Very active community,public
+N068,Airtree,Different,N068-1,$5bn sector with poor satisfaction,public
+N068,Airtree,Different,N068-2,Business model has software-like numbers,company data
+N068,Airtree,Different,N068-3,World-class product founders,people
+N069,Airtree,Whispli,N069-1,Founder had been a whistleblower himself,public
+N069,Airtree,Whispli,N069-2,"Used by ASX, Qantas and four large banks",public
+N069,Airtree,Whispli,N069-3,Fit with the problem was clear on first meeting,people
+N070,Airtree,Huddle,N070-1,People have stopped trusting insurers,public
+N070,Airtree,Huddle,N070-2,$1bn of cover and growing 700% a year,company data
+N070,Airtree,Huddle,N070-3,Mission-driven culture from day one,people
+N071,Tidal,Fair Supply,N071-1,Founders were exceptional from the first call,people
+N071,Tidal,Fair Supply,N071-2,Ran a clean process and built conviction with each new fact,people
+N071,Tidal,Fair Supply,N071-3,Humility and speed toward an outcome,people
+N071,Tidal,Fair Supply,N071-4,Founder's 15 years on supply chain data,public
+N071,Tidal,Fair Supply,N071-5,Large potential of the core technology,public
+N072,Tidal,AIMon,N072-1,Companies need reliable AI,public
+N072,Tidal,AIMon,N072-2,Generative AI spending is growing fast,public
+N072,Tidal,AIMon,N072-3,Founder scaled products at AppDynamics,public
+N072,Tidal,AIMon,N072-4,Developer-led growth can build a moat,public
+N073,Tidal,Asseti,N073-1,Founder's 15 years in drone imagery,public
+N073,Tidal,Asseti,N073-2,Resilience and drive as a solo founder,people
+N073,Tidal,Asseti,N073-3,Growing over 200% a year,company data
+N073,Tidal,Asseti,N073-4,"Trusted by Mirvac, CBRE and Toyota",public
+N073,Tidal,Asseti,N073-5,Building owners are going digital,public
+N074,Tidal,Blakthumb,N074-1,Fast-growing indoor farming market,public
+N074,Tidal,Blakthumb,N074-2,Among the most determined founders in years,people
+N074,Tidal,Blakthumb,N074-3,Teams still run on spreadsheets and whiteboards,public
+N075,Tidal,Checkbox,N075-1,Tracked the business for months before the round,people
+N075,Tidal,Checkbox,N075-2,"Took advice, moved fast and met their forecasts",people
+N075,Tidal,Checkbox,N075-3,Culture of testing and iterating,people
+N075,Tidal,Checkbox,N075-4,"Margins, retention and growing ARR",company data
+N075,Tidal,Checkbox,N075-5,No-code automation market is growing,public
+N076,Tidal,Flagship,N076-1,Worked closely with the team for six months,people
+N076,Tidal,Flagship,N076-2,Founder has been both retailer and retail technologist,public
+N076,Tidal,Flagship,N076-3,Built an exceptional team,people
+N076,Tidal,Flagship,N076-4,Data on store performance no one else has,company data
+N076,Tidal,Flagship,N076-5,Long-held view on e-commerce,public
+N077,Tidal,FrankieOne (seed to Series A),N077-1,Founders were their own first customer,public
+N077,Tidal,FrankieOne (seed to Series A),N077-2,Clear vision and discipline to test the market,people
+N077,Tidal,FrankieOne (seed to Series A),N077-3,First 50 customers came inbound,company data
+N077,Tidal,FrankieOne (seed to Series A),N077-4,Rules make identity checks hard,public
+N078,Tidal,Loopit,N078-1,Cost of car ownership is underestimated,public
+N078,Tidal,Loopit,N078-2,Founders lived the customer's problem,public
+N078,Tidal,Loopit,N078-3,Strong unit economics,company data
+N078,Tidal,Loopit,N078-4,Bootstrapped to product-market fit,company data
+N079,Tidal,MediScan AI,N079-1,Medical evaluators are at capacity,public
+N079,Tidal,MediScan AI,N079-2,Co-founder has a health tech exit,public
+N079,Tidal,MediScan AI,N079-3,Early customers won by the founders,company data
+N079,Tidal,MediScan AI,N079-4,Disciplined spending,company data
+N080,Tidal,Minikai,N080-1,$50bn in government care funding,public
+N080,Tidal,Minikai,N080-2,Technical skill with a real sense of mission,people
+N080,Tidal,Minikai,N080-3,Major care providers signed,company data
+N080,Tidal,Minikai,N080-4,Same rules exist in other countries,public
+N081,Tidal,Operata,N081-1,Founders' 40 years in voice systems,public
+N081,Tidal,Operata,N081-2,Call centres are moving to the cloud,public
+N081,Tidal,Operata,N081-3,Strong product built with little funding,company data
+N081,Tidal,Operata,N081-4,Easy to install through a browser,public
+N082,Tidal,Orkestra,N082-1,Clean energy is a $2 trillion shift,public
+N082,Tidal,Orkestra,N082-2,Loved by customers and used at scale,company data
+N082,Tidal,Orkestra,N082-3,Team has proven it can build,people
+N082,Tidal,Orkestra,N082-4,Large energy retailers as customers,company data
+N083,Tidal,Refold,N083-1,Founders built and sold a company together,public
+N083,Tidal,Refold,N083-2,Cut integration time by 90% for a customer,company data
+N083,Tidal,Refold,N083-3,Moved fast with deep product conviction,people
+N083,Tidal,Refold,N083-4,Early enterprise traction,company data
+N084,Tidal,Renewtrak,N084-1,Worked closely with the leaders for twelve months,people
+N084,Tidal,Renewtrak,N084-2,Team's background in payments,public
+N084,Tidal,Renewtrak,N084-3,"HP, Lenovo and VMware as customers",public
+N084,Tidal,Renewtrak,N084-4,Software keeps taking more of company spending,public
+N085,Tidal,SecurePII,N085-1,New payment rules make this mandatory,public
+N085,Tidal,SecurePII,N085-2,Founders' decades in voice systems,public
+N085,Tidal,SecurePII,N085-3,Bootstrapped through early customers,company data
+N085,Tidal,SecurePII,N085-4,Sold through Cisco and telcos,public
+N085,Tidal,SecurePII,N085-5,Speed and conviction,people
+N086,Tidal,Shippit,N086-1,Complementary skills and enthusiasm from the first meeting,people
+N086,Tidal,Shippit,N086-2,Willing to listen and learn,people
+N086,Tidal,Shippit,N086-3,Made hard calls in a downturn,people
+N086,Tidal,Shippit,N086-4,Some of the best growth numbers they had seen,company data
+N086,Tidal,Shippit,N086-5,Online shopping keeps growing,public
+N087,Tidal,Tendl,N087-1,Founder sold a company in government data,public
+N087,Tidal,Tendl,N087-2,Customer focus and precise execution,people
+N087,Tidal,Tendl,N087-3,Tendering is slow and manual,public
+N088,Tidal,TheLoops,N088-1,Support teams are overwhelmed,public
+N088,Tidal,TheLoops,N088-2,Founders' senior roles at ServiceNow and SAP,public
+N088,Tidal,TheLoops,N088-3,Told the whole story through the demo,people
+N088,Tidal,TheLoops,N088-4,Strong working partnership,people
+N089,Tidal,Upflowy,N089-1,Founder solved the problem at his last business,public
+N089,Tidal,Upflowy,N089-2,Speed of getting a test product to customers,people
+N089,Tidal,Upflowy,N089-3,Hands-on work with early users,people
+N089,Tidal,Upflowy,N089-4,Product-led model,public
+N090,Tidal,Vinyl,N090-1,Founder is well known in accounting tech,public
+N090,Tidal,Vinyl,N090-2,Backed by the founders of Ignition and Dext,public
+N090,Tidal,Vinyl,N090-3,"700 beta users, many already paying",company data
+N090,Tidal,Vinyl,N090-4,Can build trust in a cautious industry,people
+N091,Blackbird,Instant,N091-1,Shoppers abandon slow checkouts,public
+N091,Blackbird,Instant,N091-2,Composure and conviction beyond their years,people
+N091,Blackbird,Instant,N091-3,Insight well beyond their years,people
+N092,Blackbird,Kiki,N092-1,Pure bet on the founders,people
+N092,Blackbird,Kiki,N092-2,$350K revenue on $120K raised,company data
+N092,Blackbird,Kiki,N092-3,Relentless at getting attention for free,people
+N092,Blackbird,Kiki,N092-4,Shut a profitable business to chase a bigger one,people
+N093,Blackbird,Lexer,N093-1,Founders' careers in customer data,public
+N093,Blackbird,Lexer,N093-2,Found product fit after years of trying,company data
+N093,Blackbird,Lexer,N093-3,Clear product in a crowded market,company data
+N093,Blackbird,Lexer,N093-4,Contagious vision and ambition,people
+N094,Blackbird,Marqo,N094-1,Search is moving to a new method,public
+N094,Blackbird,Marqo,N094-2,Founder's research at UCL and Stanford,public
+N094,Blackbird,Marqo,N094-3,Founders attract great people,people
+N094,Blackbird,Marqo,N094-4,Improves search for current customers,company data
+N094,Blackbird,Marqo,N094-5,Backed by the founders of Cohere,public
+N095,Blackbird,Mint Innovation,N095-1,Only a fifth of e-waste is recycled,public
+N095,Blackbird,Mint Innovation,N095-2,Low-cost process,company data
+N095,Blackbird,Mint Innovation,N095-3,Very careful with money,company data
+N096,Blackbird,MoreGoodDays,N096-1,Got to know the founder through their programs before a company,people
+N096,Blackbird,MoreGoodDays,N096-2,Impressed by her pace,people
+N096,Blackbird,MoreGoodDays,N096-3,Founder's record in global health,public
+N096,Blackbird,MoreGoodDays,N096-4,1.6 billion people live with chronic pain,public
+N097,Blackbird,Multitudes,N097-1,Founder's passion attracts great talent,people
+N097,Blackbird,Multitudes,N097-2,Customer cut cycle time by 30%,company data
+N097,Blackbird,Multitudes,N097-3,Remote work makes teams measurable,public
+N097,Blackbird,Multitudes,N097-4,Data team from Xero and PhD research,public
+N098,Blackbird,Nomad Atomics,N098-1,Among the best physicists in the field,public
+N098,Blackbird,Nomad Atomics,N098-2,Early mining contracts,company data
+N098,Blackbird,Nomad Atomics,N098-3,Growing markets beyond mining,public
+N098,Blackbird,Nomad Atomics,N098-4,Next product could have software-like margins,company data
+N099,Blackbird,AskNicely,N099-1,Customers like Jetstar change how they work with it,company data
+N099,Blackbird,AskNicely,N099-2,Keeping customers matters more than winning them,public
+N099,Blackbird,AskNicely,N099-3,Companies collect feedback but do not act on it,public
+N100,Blackbird,Gilmour Space (Series A),N100-1,Time with the team showed rockets can be built like a startup,people
+N100,Blackbird,Gilmour Space (Series A),N100-2,Small satellites cannot get launched,public
+N100,Blackbird,Gilmour Space (Series A),N100-3,Launch costs are bloated,public
+N101,Blackbird,Incodocs,N101-1,"Founders doing their life's work, eager to learn",people
+N101,Blackbird,Incodocs,N101-2,Huge global market,public
+N101,Blackbird,Incodocs,N101-3,Founders ran a trading business themselves,public
+N101,Blackbird,Incodocs,N101-4,Work ethic that goes through walls,people
+N101,Blackbird,Incodocs,N101-5,Maersk led the round,public
+N102,Blackbird,MOVUS,N102-1,Sensors became cheap,public
+N102,Blackbird,MOVUS,N102-2,Machine failure stops a whole plant,public
+N102,Blackbird,MOVUS,N102-3,Founders have known each other ten years,public
+N103,Blackbird,One Future Football,N103-1,New idea that could change how fans take part,public
+N104,Blackbird,Oscer,N104-1,Built the first product while working as a surgeon,people
+N104,Blackbird,Oscer,N104-2,One of the best cases of life mission they have seen,people
+N104,Blackbird,Oscer,N104-3,Founder's following on YouTube,public
+N104,Blackbird,Oscer,N104-4,Co-founders' records at IBM and Goldman,public
+N104,Blackbird,Oscer,N104-5,Doctors make diagnosis errors,public
+N105,Blackbird,Ovira,N105-1,Progress they watched through Startmate,people
+N105,Blackbird,Ovira,N105-2,Won FDA and TGA approval alone,public
+N105,Blackbird,Ovira,N105-3,88% of women have the problem,public
+N105,Blackbird,Ovira,N105-4,Founder's own experience of the problem,people
+N105,Blackbird,Ovira,N105-5,People volunteer to work for her,people
+N106,Blackbird,Partly,N106-1,Founder's work at Rocket Lab,public
+N106,Blackbird,Partly,N106-2,"Commitment to customers, in the workshop with them",people
+N106,Blackbird,Partly,N106-3,Messy problem in a large market,public
+N106,Blackbird,Partly,N106-4,Ambition,people
+N107,Blackbird,PsiQuantum,N107-1,Founders are world leaders in the field,public
+N107,Blackbird,PsiQuantum,N107-2,Uses existing chip factories,public
+N107,Blackbird,PsiQuantum,N107-3,Usefulness of quantum computing,public
+N107,Blackbird,PsiQuantum,N107-4,Conviction in the technical plan,people
+N108,Blackbird,Raine,N108-1,Had seen the founders work,people
+N108,Blackbird,Raine,N108-2,Record crowdfunding in 43 minutes,public
+N108,Blackbird,Raine,N108-3,Founders' records at LIFX and BajaBoard,public
+N109,Blackbird,Roborigger,N109-1,Founder's two earlier engineering firms,public
+N109,Blackbird,Roborigger,N109-2,Trials signed with Japanese builders,company data
+N109,Blackbird,Roborigger,N109-3,Dangerous job suited to robots,public
+N110,Blackbird,Sitemate,N110-1,Conviction grew since 2017,people
+N110,Blackbird,Sitemate,N110-2,Gritty and careful with money,people
+N110,Blackbird,Sitemate,N110-3,Building is one of the least digital industries,public
+N110,Blackbird,Sitemate,N110-4,Customers spread it by referral,company data
+N111,Blackbird,Sonder,N111-1,Survived losing their main revenue overnight,people
+N111,Blackbird,Sonder,N111-2,Grew six times in two years,company data
+N111,Blackbird,Sonder,N111-3,Knew the founders since 2018,people
+N111,Blackbird,Sonder,N111-4,Founders' military background,public
+N112,Blackbird,Soul Aether,N112-1,Stories now spread across many formats,public
+N112,Blackbird,Soul Aether,N112-2,Founders' creative records,public
+N112,Blackbird,Soul Aether,N112-3,Backed by Disney's former COO,public
+N113,Blackbird,Spice AI,N113-1,Founder's eleven years at Microsoft,public
+N113,Blackbird,Spice AI,N113-2,Apps now depend on live data,public
+N113,Blackbird,Spice AI,N113-3,Backed by the heads of GitHub and Azure,public
+N114,Blackbird,Sumday,N114-1,Each accounting firm brings hundreds of clients,company data
+N114,Blackbird,Sumday,N114-2,Founders' 35 years in accounting,public
+N114,Blackbird,Sumday,N114-3,Run through brick walls attitude,people
+N114,Blackbird,Sumday,N114-4,Carbon estimates are rough,public
+N115,Blackbird,SunDrive,N115-1,Technical progress since the seed round,company data
+N115,Blackbird,SunDrive,N115-2,Copper can replace costly silver,public
+N115,Blackbird,SunDrive,N115-3,$3M government grant,public
+N116,Blackbird,Syenta,N116-1,Another founder vouched for her drive to learn,people
+N116,Blackbird,Syenta,N116-2,Strong instinct for customers,people
+N116,Blackbird,Syenta,N116-3,Founder's PhD in electrochemistry,public
+N116,Blackbird,Syenta,N116-4,Already has customers,company data
+N117,Blackbird,Vow,N117-1,Scrappy founders who experiment,people
+N117,Blackbird,Vow,N117-2,Unique vision for food,public
+N118,Blackbird,See-Mode,N118-1,Grit in moving the whole company to Melbourne,people
+N118,Blackbird,See-Mode,N118-2,Every partner noted how far the founders had come,people
+N118,Blackbird,See-Mode,N118-3,Regulatory approval,public
+N118,Blackbird,See-Mode,N118-4,First customers signed on little money,company data
+N119,Blackbird,Earth AI,N119-1,Cold called mining companies alphabetically,people
+N119,Blackbird,Earth AI,N119-2,Data effects that may grow,company data
+N119,Blackbird,Earth AI,N119-3,Exploration still runs on gut feel,public
+N120,Blackbird,Sunfed,N120-1,Meat at this scale cannot last,public
+N120,Blackbird,Sunfed,N120-2,Commitment to the mission,people
+N121,Blackbird,Blinq,N121-1,One of the fastest growing viral products,company data
+N121,Blackbird,Blinq,N121-2,Obsessed with product,people
+N121,Blackbird,Blinq,N121-3,Teams need to manage identity,public
+N121,Blackbird,Blinq,N121-4,Solved his own problem,public
+N122,Blackbird,Fleet,N122-1,Small satellites cut the cost of a network,public
+N122,Blackbird,Fleet,N122-2,Grit and hustle seen over a few months,people
+N122,Blackbird,Fleet,N122-3,Old satellite firms focus elsewhere,public
+N123,Blackbird,Tracksuit,N123-1,Brand tracking costs over $60K a study,public
+N123,Blackbird,Tracksuit,N123-2,Customers like Eucalyptus love it,company data
+N123,Blackbird,Tracksuit,N123-3,Attracting great talent,people
+N123,Blackbird,Tracksuit,N123-4,Co-founder was one of their scouts,people
+N124,Blackbird,Nura,N124-1,Founders' work in hearing science,public
+N124,Blackbird,Nura,N124-2,Tried the product and loved it,company data
+N124,Blackbird,Nura,N124-3,Rare connection to the problem,people
+N125,AfterWork,OwnHome (Series A),N125-1,Team winning the trust of lenders and home buyers,people
+N125,AfterWork,OwnHome (Series A),N125-2,Staff say the founders are the best leaders they have met,people
+N125,AfterWork,OwnHome (Series A),N125-3,Nine homes settled and several lenders signed,company data
+N125,AfterWork,OwnHome (Series A),N125-4,Square Peg and Commonwealth Bank joined the round,public
+N126,AfterWork,Avarni,N126-1,Reporting rules on supply chain emissions are coming,public
+N126,AfterWork,Avarni,N126-2,Passion and expertise of the founders,people
+N126,AfterWork,Avarni,N126-3,Clear position in a crowded field,public
+N126,AfterWork,Avarni,N126-4,Named by KPMG as a key player,public
+N127,AfterWork,Blakthumb,N127-1,Law changes brought billions into the industry,public
+N127,AfterWork,Blakthumb,N127-2,Six years of research by the founders,public
+N127,AfterWork,Blakthumb,N127-3,"Commitment, passion and knowledge",people
+N128,AfterWork,Functionly,N128-1,"Founder grew his last product to 51,000 organisations",public
+N128,AfterWork,Functionly,N128-2,Blown away by every team member they met,people
+N128,AfterWork,Functionly,N128-3,Watched them improve the product at rare speed,people
+N128,AfterWork,Functionly,N128-4,Steady early customer growth from the product itself,company data
+N129,AfterWork,Gridcog,N129-1,Shift to shared energy projects,public
+N129,AfterWork,Gridcog,N129-2,"Deep knowledge, relationships and passion",people
+N129,AfterWork,Gridcog,N129-3,Fast launch and early customers,company data
+N130,AfterWork,Lyka,N130-1,$100bn pet food market,public
+N130,AfterWork,Lyka,N130-2,Demand for fresh food will rise,public
+N130,AfterWork,Lyka,N130-3,Founder's personal reason for building it,people
+N131,AfterWork,Medoo,N131-1,Knew the founder through their community first,people
+N131,AfterWork,Medoo,N131-2,Watched the founders test and lower each risk,people
+N131,AfterWork,Medoo,N131-3,Coaching will grow as middle management shrinks,public
+N131,AfterWork,Medoo,N131-4,Built trust with coaches before launch,public
+N132,AfterWork,OfferFit,N132-1,Founder built an education non-profit,public
+N132,AfterWork,OfferFit,N132-2,Early hires left well-paid jobs to join,people
+N132,AfterWork,OfferFit,N132-3,Customer results beat ordinary testing,company data
+N132,AfterWork,OfferFit,N132-4,Their own partner knew the problem from KFC,company data
+N133,AfterWork,OwnHome (pre-seed),N133-1,Founders' records at Bain and Wise,public
+N133,AfterWork,OwnHome (pre-seed),N133-2,Lenders interested and a waitlist ready,company data
+N133,AfterWork,OwnHome (pre-seed),N133-3,How carefully they had lowered the risks,people
+N133,AfterWork,OwnHome (pre-seed),N133-4,Won Commonwealth Bank's program,public
+N134,AfterWork,PropHero,N134-1,Watched a focused team go from idea to first purchases,people
+N134,AfterWork,PropHero,N134-2,Clients doubling every quarter,company data
+N134,AfterWork,PropHero,N134-3,40% of customers buy again,company data
+N134,AfterWork,PropHero,N134-4,Senior hires from McKinsey and Amazon,public
+N134,AfterWork,PropHero,N134-5,Excellent Trustpilot reviews,public
+N135,AfterWork,Ripe Robotics,N135-1,"Built three prototypes on $70,000",people
+N135,AfterWork,Ripe Robotics,N135-2,Three early customers and a $100M pipeline,company data
+N135,AfterWork,Ripe Robotics,N135-3,Provisional patent,public
+N135,AfterWork,Ripe Robotics,N135-4,Fruit growers cannot find workers,public
+N136,AfterWork,Samphire,N136-1,Founders' expertise in neuroscience,public
+N136,AfterWork,Samphire,N136-2,"Passion, energy and commercial sense",people
+N136,AfterWork,Samphire,N136-3,Early test results,company data
+N136,AfterWork,Samphire,N136-4,Women's health is poorly served,public
+N137,AfterWork,Send,N137-1,Three months of getting to know the team,people
+N137,AfterWork,Send,N137-2,Doubled monthly revenue in those months,company data
+N137,AfterWork,Send,N137-3,Partners include Flight Centre and Qantas,public
+N137,AfterWork,Send,N137-4,4.7 on Trustpilot,public
+N138,AfterWork,Stropro,N138-1,Banks are losing their grip on finance,public
+N138,AfterWork,Stropro,N138-2,Founder knows private wealth,public
+N138,AfterWork,Stropro,N138-3,Investment banks willing to work with them,company data
+N138,AfterWork,Stropro,N138-4,Moved by the founder's mission,people
+N139,AfterWork,SwingVision,N139-1,Saw the team do everything they said in Techstars,people
+N139,AfterWork,SwingVision,N139-2,Lead in computer vision for tennis,public
+N139,AfterWork,SwingVision,N139-3,Backed by Tennis Australia and Andy Roddick,public
+N139,AfterWork,SwingVision,N139-4,Customers are obsessed with it,company data
+N140,AfterWork,tikpay,N140-1,$720bn in fares a year,public
+N140,AfterWork,tikpay,N140-2,Founder's whole career in ticketing,public
+N140,AfterWork,tikpay,N140-3,Turned deep knowledge into a clear product vision,people
+N141,AfterWork,Tirtyl,N141-1,Founder's past roles at Rocket Internet companies,public
+N141,AfterWork,Tirtyl,N141-2,"Smart, creative and fast while bootstrapping",people
+N141,AfterWork,Tirtyl,N141-3,Clear thinking on how to scale,people
+N141,AfterWork,Tirtyl,N141-4,Brand customers love,company data
+N142,AfterWork,Vitruvian,N142-1,Home fitness is growing,public
+N142,AfterWork,Vitruvian,N142-2,Years of rebuilding the machine in his garage,people
+N142,AfterWork,Vitruvian,N142-3,Product already works well,company data
+N142,AfterWork,Vitruvian,N142-4,Attractive margins,company data
+N142,AfterWork,Vitruvian,N142-5,Progress in a short time,people
+N143,AfterWork,klikit,N143-1,Founder's record at Uber,public
+N143,AfterWork,klikit,N143-2,"Ambitious, curious, tenacious and resourceful",people
+N143,AfterWork,klikit,N143-3,70 locations and $3M processed,company data
+N143,AfterWork,klikit,N143-4,Pace since the first cheque,people
+N143,AfterWork,klikit,N143-5,Similar models work in the US,public
+N144,Blackbird,Baseten (Series F),N144-1,Revenue up about 20 times in a year,company data
+N144,Blackbird,Baseten (Series F),N144-2,Customer retention among the best in ten years,company data
+N144,Blackbird,Baseten (Series F),N144-3,Every reference call said the same,company data
+N144,Blackbird,Baseten (Series F),N144-4,Frontier labs now compete with their customers,public
+N145,Blackbird,Eucalyptus,N145-1,One of the fastest growing companies they have funded,company data
+N145,Blackbird,Eucalyptus,N145-2,Obsession with customer experience,people
+N145,Blackbird,Eucalyptus,N145-3,Watching the team attract great people,people
+N145,Blackbird,Eucalyptus,N145-4,Telehealth is growing,public
+N146,Blackbird,Ao Air,N146-1,Filter captures 99.8% of fine particles,public
+N146,Blackbird,Ao Air,N146-2,Founders' mixed backgrounds,public
+N146,Blackbird,Ao Air,N146-3,Air quality matters more after Covid,public
+N146,Blackbird,Ao Air,N146-4,Founder who tinkers for years in his shed,people
+N147,Blackbird,Aquila,N147-1,A year of watching how fast the founder learns,people
+N147,Blackbird,Aquila,N147-2,"Built a prototype in six months on $75,000",people
+N147,Blackbird,Aquila,N147-3,Solar power arrives at the wrong time of day,public
+N147,Blackbird,Aquila,N147-4,Falling laser and solar costs,public
+N148,Blackbird,Atticus,N148-1,Obsession with product quality,people
+N148,Blackbird,Atticus,N148-2,"Half the ASX10 use it, with no sales team",company data
+N148,Blackbird,Atticus,N148-3,Customers call it a must-have,company data
+N148,Blackbird,Atticus,N148-4,Rules demand checked documents,public
+N149,Blackbird,Baseten (Series E),N149-1,Watched the team for ten years,people
+N149,Blackbird,Baseten (Series E),N149-2,Customers include Cursor and Abridge,public
+N149,Blackbird,Baseten (Series E),N149-3,Demand for running models is exploding,public
+N149,Blackbird,Baseten (Series E),N149-4,Treat customers as community,people
+N150,Blackbird,Carepatron (seed),N150-1,"5,000 users growing 40% a month",company data
+N150,Blackbird,Carepatron (seed),N150-2,"Customer-obsessed, frugal and focused",people
+N150,Blackbird,Carepatron (seed),N150-3,Shipping fast with low spending,company data
+N150,Blackbird,Carepatron (seed),N150-4,75% of users come organically,company data
+N151,Blackbird,Carepatron (pre-seed),N151-1,Founder's family ran a rest home,public
+N151,Blackbird,Carepatron (pre-seed),N151-2,Clear philosophy on building product,people
+N151,Blackbird,Carepatron (pre-seed),N151-3,Health software frustrates its users,public
+N152,Blackbird,Carted,N152-1,"Founder served 25,000 merchants",public
+N152,Blackbird,Carted,N152-2,Shopping is moving into content,public
+N152,Blackbird,Carted,N152-3,Big ambitions,people
+N153,Blackbird,Checkmate,N153-1,Online shopping is fragmented,public
+N153,Blackbird,Checkmate,N153-2,Founders' records at EasyPost and Apple,public
+N153,Blackbird,Checkmate,N153-3,Customers love it,company data
+N153,Blackbird,Checkmate,N153-4,Hungry rather than proven,people
+N153,Blackbird,Checkmate,N153-5,Shipped a lot in a few months,people
+N154,Blackbird,Clove,N154-1,Founders' records as early Canva leaders,public
+N154,Blackbird,Clove,N154-2,Had seen their work at Canva from the inside,people
+N154,Blackbird,Clove,N154-3,Recipe sites are poor,public
+N155,Blackbird,Cortical Labs,N155-1,Chips are hitting limits,public
+N155,Blackbird,Cortical Labs,N155-2,Blown away by the founders' expertise,people
+N155,Blackbird,Cortical Labs,N155-3,One of the most compelling roadmaps they have seen,company data
+N156,Blackbird,Cotiss,N156-1,Founder cold called 250 procurement managers a week,people
+N156,Blackbird,Cotiss,N156-2,Complementary founding team,people
+N156,Blackbird,Cotiss,N156-3,Procurement teams are badly served,public
+N156,Blackbird,Cotiss,N156-4,Early customer feedback,company data
+N157,Blackbird,Cyble,N157-1,Cyber attacks and rules are growing,public
+N157,Blackbird,Cyble,N157-2,Founders' security backgrounds,public
+N157,Blackbird,Cyble,N157-3,Fortune 500 customers,company data
+N157,Blackbird,Cyble,N157-4,Building it is their life mission,people
+N158,Blackbird,Dovetail,N158-1,No main tool for researchers yet,public
+N158,Blackbird,Dovetail,N158-2,Founders met at Atlassian,public
+N158,Blackbird,Dovetail,N158-3,Obsession with user experience,people
+N158,Blackbird,Dovetail,N158-4,"Customers include Square, Shopify and Harvard",public
+N158,Blackbird,Dovetail,N158-5,Grew with three staff and no sales team,company data
+N159,Blackbird,Edrolo,N159-1,Impressed by their leaps through Startmate,people
+N159,Blackbird,Edrolo,N159-2,Watched their ambition grow every round,people
+N159,Blackbird,Edrolo,N159-3,Efficient business with loyal schools,company data
+N159,Blackbird,Edrolo,N159-4,Doing their life's work,people
+N160,Blackbird,EnergyBank,N160-1,Clean energy needs storage,public
+N160,Blackbird,EnergyBank,N160-2,"Founder questions everything, tests and learns",people
+N160,Blackbird,EnergyBank,N160-3,Co-founders' work in batteries and offshore energy,public
+N161,Blackbird,Excellent,N161-1,Founder scaled an HR company over ten years,public
+N161,Blackbird,Excellent,N161-2,Members say it changed their careers,company data
+N161,Blackbird,Excellent,N161-3,Employee experience will matter more than HR,public
+N161,Blackbird,Excellent,N161-4,Obsessed with improving working life,people
+N162,Blackbird,Fable,N162-1,Had backed the founder before,people
+N162,Blackbird,Fable,N162-2,World needs new protein,public
+N162,Blackbird,Fable,N162-3,Co-founders are a mushroom expert and a farmer,public
+N162,Blackbird,Fable,N162-4,Sold in hundreds of supermarkets,public
+N163,Blackbird,First AML,N163-1,Compliance checks are slow and costly,public
+N163,Blackbird,First AML,N163-2,Used it themselves as a customer,company data
+N163,Blackbird,First AML,N163-3,Investor lived the checkout problem before,public
+N163,Blackbird,First AML,N163-4,Customers would not switch,company data
+N164,Blackbird,FL0,N164-1,Founders built and sold a company together,public
+N164,Blackbird,FL0,N164-2,Developers are a bottleneck,public
+N164,Blackbird,FL0,N164-3,Sharp sense of product and customers,people
+N165,Blackbird,Forage,N165-1,Two million users from 200 countries,public
+N165,Blackbird,Forage,N165-2,Most users come by word of mouth,company data
+N165,Blackbird,Forage,N165-3,100+ programs from large employers,public
+N165,Blackbird,Forage,N165-4,Large hiring and learning markets,public
+N166,Blackbird,Forte,N166-1,Education costs are out of control,public
+N166,Blackbird,Forte,N166-2,Pays only when people find work,public
+N166,Blackbird,Forte,N166-3,Founder able to start a movement,people
+N167,Blackbird,Foundry Lab,N167-1,Fifteen years as an industrial designer,public
+N167,Blackbird,Foundry Lab,N167-2,Thinks from first principles,people
+N167,Blackbird,Foundry Lab,N167-3,Working parts cast in under eight hours,company data
+N168,Blackbird,Gilmour Space (Series E),N168-1,First orbital launch attempt,public
+N168,Blackbird,Gilmour Space (Series E),N168-2,Founder moved long before conditions were ready,people
+N168,Blackbird,Gilmour Space (Series E),N168-3,Large funds joined the round,public
+N169,Blackbird,Halter (Series D),N169-1,Strong growth with very low churn,company data
+N169,Blackbird,Halter (Series D),N169-2,Almost all farmers use it daily,company data
+N169,Blackbird,Halter (Series D),N169-3,One in ten NZ farms use it,public
+N169,Blackbird,Halter (Series D),N169-4,Rule changes open Australian states,public
+N169,Blackbird,Halter (Series D),N169-5,New senior hires,public
+N170,Blackbird,Halter (Series E),N170-1,Seven months with no customer lost,company data
+N170,Blackbird,Halter (Series E),N170-2,Founder who learns everything,people
+N170,Blackbird,Halter (Series E),N170-3,Grew up on a farm,public
+N170,Blackbird,Halter (Series E),N170-4,Built 20 versions of the collar,people
+N171,Blackbird,Halter (Series F),N171-1,Beaten forecasts eight quarters in a row,company data
+N171,Blackbird,Halter (Series F),N171-2,"2,000 farms in North America",public
+N171,Blackbird,Halter (Series F),N171-3,Word of mouth carries each new market,company data
+N171,Blackbird,Halter (Series F),N171-4,Founder's passion from the first meeting,people
+N172,Blackbird,Halter (Series B),N172-1,"Passion for product, customers and company building",people
+N172,Blackbird,Halter (Series B),N172-2,Founder's work at Rocket Lab,public
+N172,Blackbird,Halter (Series B),N172-3,Product that changes farmers' lives,company data
+N173,Blackbird,Halter (Series C),N173-1,Exponential growth with a small sales team,company data
+N173,Blackbird,Halter (Series C),N173-2,Farmers share what works in close communities,public
+N173,Blackbird,Halter (Series C),N173-3,Ambitious response to success,people
+N174,Blackbird,HIVERY,N174-1,Retail needs a jump in productivity,public
+N174,Blackbird,HIVERY,N174-2,Technical founders from Data61,public
+N174,Blackbird,HIVERY,N174-3,Senior retail advisers,public
+N174,Blackbird,HIVERY,N174-4,Talked Coca-Cola Amatil into hosting their event,people
+N175,Blackbird,HYPR,N175-1,Had backed the founder at Zoox,people
+N175,Blackbird,HYPR,N175-2,Founder's record at Zoox,public
+N175,Blackbird,HYPR,N175-3,Ambition,people
+N176,EVP,BlendAI,N176-1,Shopify's app store has no clear leader in marketing,public
+N176,EVP,BlendAI,N176-2,"Earlier app-store bets, Deputy and Ignition, grew this way",public
+N176,EVP,BlendAI,N176-3,Knew the founder socially for years before meeting him about work,people
+N176,EVP,BlendAI,N176-4,Founders have the skills and drive,people
+N177,EVP,Canibuild,N177-1,Founder ran a building company and was the first user,public
+N177,EVP,Canibuild,N177-2,$1M to $3M ARR in seven months,company data
+N177,EVP,Canibuild,N177-3,Under 1% monthly churn and strong unit economics,company data
+N177,EVP,Canibuild,N177-4,Grew with no sales team,company data
+N178,EVP,Deckard,N178-1,Founders' patents and decade together at Qualcomm,public
+N178,EVP,Deckard,N178-2,Obsession with building product,people
+N178,EVP,Deckard,N178-3,Energy and commitment of the team when they met,people
+N178,EVP,Deckard,N178-4,Introduced by a founder they already backed,people
+N179,EVP,Explorate,N179-1,Founders come from freight forwarding,public
+N179,EVP,Explorate,N179-2,100+ customers and $75M in bookings,company data
+N179,EVP,Explorate,N179-3,Obvious commitment and passion for the mission,people
+N179,EVP,Explorate,N179-4,Strong customer advocacy,company data
+N179,EVP,Explorate,N179-5,Large market,public
+N180,EVP,Particular Audience,N180-1,$5 trillion online retail market,public
+N180,EVP,Particular Audience,N180-2,"Knew the founder for 1,199 days before investing",people
+N180,EVP,Particular Audience,N180-3,Mutual trust by the time they invested,people
+N180,EVP,Particular Audience,N180-4,Growing nearly 300% a year,company data
+N180,EVP,Particular Audience,N180-5,Net revenue retention above 150%,company data
+N180,EVP,Particular Audience,N180-6,Contracted revenue that doubles the business,company data
+N181,EVP,Practice Ignition (Series C),N181-1,Founder ran an accounting firm,public
+N181,EVP,Practice Ignition (Series C),N181-2,"300,000 client relationships and hundreds of millions in payments a quarter",company data
+N181,EVP,Practice Ignition (Series C),N181-3,Two founders whose strengths fit together,people
+N181,EVP,Practice Ignition (Series C),N181-4,Leadership has proven itself,people
+N182,EVP,Programa,N182-1,Founders come from interior design and trade shows,public
+N182,EVP,Programa,N182-2,Growing 15 to 20% a month,company data
+N182,EVP,Programa,N182-3,Exceptional referral rates,company data
+N182,EVP,Programa,N182-4,Brands calling in without being asked,company data
+N183,EVP,Veridooh,N183-1,Outdoor ads are hard to measure,public
+N183,EVP,Veridooh,N183-2,Founders have worked together for ten years,public
+N183,EVP,Veridooh,N183-3,160+ customers,company data
+N183,EVP,Veridooh,N183-4,Growing around four times through the slowdown,company data
+N184,EVP,AutoGrab,N184-1,Stellar financial performance,company data
+N184,EVP,AutoGrab,N184-2,New solution for a large market,public
+N184,EVP,AutoGrab,N184-3,Founders are industry insiders,public
+N184,EVP,AutoGrab,N184-4,300+ customers in four countries,company data
+N185,EVP,InvestorHub,N185-1,Courage to drop a growing product for a better one,people
+N185,EVP,InvestorHub,N185-2,Focus on culture,people
+N185,EVP,InvestorHub,N185-3,Extreme commitment to win,people
+N185,EVP,InvestorHub,N185-4,A customer asked to join the round during a reference call,company data
+N185,EVP,InvestorHub,N185-5,Growth and customer usage,company data
+N186,EVP,splose,N186-1,$6M ARR growing 115%,company data
+N186,EVP,splose,N186-2,75% of trials convert,company data
+N186,EVP,splose,N186-3,Satisfaction above 90%,company data
+N186,EVP,splose,N186-4,$500M opportunity in three markets,public
+N187,EVP,Termina,N187-1,Three retailers control 70% of the market,public
+N187,EVP,Termina,N187-2,Meters managed doubled in a year,company data
+N187,EVP,Termina,N187-3,Strong customer retention,company data
+N187,EVP,Termina,N187-4,Exceptional team,people
+N187,EVP,Termina,N187-5,Small businesses cannot negotiate alone,public
+N188,EVP,Mutinex,N188-1,Trust and conviction built with the founders over 19 months,people
+N188,EVP,Mutinex,N188-2,Working through a hard process together,people
+N188,EVP,Mutinex,N188-3,Grew 50% while the deal was negotiated,company data
+N188,EVP,Mutinex,N188-4,Industry tailwinds,public
+N189,EVP,Zipline,N189-1,Watched the founder build his team over four years,people
+N189,EVP,Zipline,N189-2,How quickly the team solved problems in the pandemic,people
+N189,EVP,Zipline,N189-3,Rapid adoption by hospitals and aged care,company data
+N189,EVP,Zipline,N189-4,Met many team members and saw their operating playbook,people
+N190,EVP,Intellischool,N190-1,Founders worked in data and IT for schools,public
+N190,EVP,Intellischool,N190-2,Customer calls showed real relief,company data
+N190,EVP,Intellischool,N190-3,Mission-critical for several kinds of user,company data
+N190,EVP,Intellischool,N190-4,School data keeps growing,public
+N190,EVP,Intellischool,N190-5,Fast growth in a hard market,company data
+N191,EVP,CarClarity,N191-1,Got to know the founder for months first,people
+N191,EVP,CarClarity,N191-2,Founders are capable industry insiders,public
+N191,EVP,CarClarity,N191-3,Best-in-class Trustpilot reviews,public
+N191,EVP,CarClarity,N191-4,$24M in loans for 700+ customers,company data
+N191,EVP,CarClarity,N191-5,Passion for the problem and customer experience,people
+N192,EVP,ClearCalcs (follow-on),N192-1,Knew the founders for two years before the first cheque,people
+N192,EVP,ClearCalcs (follow-on),N192-2,Startmate and a past employer gave glowing references,people
+N192,EVP,ClearCalcs (follow-on),N192-3,Saw the founders perform up close after investing,people
+N192,EVP,ClearCalcs (follow-on),N192-4,Revenue going up,company data
+N193,EVP,ClearCalcs (first),N193-1,Customers find it ten times better,company data
+N193,EVP,ClearCalcs (first),N193-2,Four million structural engineers,public
+N193,EVP,ClearCalcs (first),N193-3,Known the founders for a number of years,people
+N193,EVP,ClearCalcs (first),N193-4,Grit and ability to attract talent,people
+N193,EVP,ClearCalcs (first),N193-5,Founder's earlier work at Stile,public
+N194,EVP,Coassemble,N194-1,Tracked the founders' progress for almost two years,people
+N194,EVP,Coassemble,N194-2,Wins customers through a better product,company data
+N194,EVP,Coassemble,N194-3,Founders' 15 years in training software,public
+N194,EVP,Coassemble,N194-4,"Hundreds of customers, many in the US",company data
+N194,EVP,Coassemble,N194-5,Vast market,public
+N195,EVP,CorePlan,N195-1,Mining exploration still runs on paper,public
+N195,EVP,CorePlan,N195-2,Founders from the industry and early Uber,public
+N195,EVP,CorePlan,N195-3,Demand as strong as they have seen,company data
+N195,EVP,CorePlan,N195-4,Contractors advertise that they use it,public
+N195,EVP,CorePlan,N195-5,Customers say it is far ahead of older products,company data
+N196,EVP,EatClub,N196-1,Restaurants pay rent for empty tables,public
+N196,EVP,EatClub,N196-2,Changing prices by the minute worked for hotels,public
+N197,EVP,Funding.com.au,N197-1,First mortgage lending has no trusted online brand,public
+N197,EVP,Funding.com.au,N197-2,All capital and interest returned to investors,company data
+N197,EVP,Funding.com.au,N197-3,Loan book grew five times in 18 months,company data
+N198,EVP,Hnry (follow-on),N198-1,Almost fanatical customer advocacy,company data
+N198,EVP,Hnry (follow-on),N198-2,Eighteen months of watching the team execute,people
+N198,EVP,Hnry (follow-on),N198-3,Strong traction,company data
+N199,EVP,Hnry (first),N199-1,Customers brought them cake,company data
+N199,EVP,Hnry (first),N199-2,Got to know the founders over months,people
+N199,EVP,Hnry (first),N199-3,Many workers now earn as contractors,public
+N200,EVP,Lumary,N200-1,Specialist software is beating general systems,public
+N200,EVP,Lumary,N200-2,Large platforms let new products build on them,public
+N201,EVP,Mooven,N201-1,Traffic delays cost projects money,public
+N201,EVP,Mooven,N201-2,Customers see value fast,company data
+N201,EVP,Mooven,N201-3,Won LendLease and Downer with no local staff,company data
+N201,EVP,Mooven,N201-4,Customers pull the product into new countries,company data
+N202,EVP,Nexl,N202-1,Law firms struggle to manage relationships,public
+N202,EVP,Nexl,N202-2,Growth in the number of lawyers,public
+N202,EVP,Nexl,N202-3,Founder understands the problem better than anyone,people
+N203,EVP,Servicely,N203-1,Mid-market companies are stuck with old tools,public
+N203,EVP,Servicely,N203-2,Founder brought ServiceNow to Australia and has exited before,public
+N203,EVP,Servicely,N203-3,Product leads its field,company data
+N203,EVP,Servicely,N203-4,"Customers, partners and senior hires committed early",company data
+N204,EVP,SprintSuite,N204-1,Founder grew up in the mining industry,public
+N204,EVP,SprintSuite,N204-2,"Speaks the customer's language, which builds trust",people
+N204,EVP,SprintSuite,N204-3,Growing over 100% a year,company data
+N204,EVP,SprintSuite,N204-4,80+ customers and $1B in invoices,company data
+N204,EVP,SprintSuite,N204-5,Did it with fewer than a dozen people,company data
+N205,Investible,Factory.app,N205-1,Founder ran a factory for twenty years,public
+N205,Investible,Factory.app,N205-2,Customers use it 3.5 hours a day,company data
+N205,Investible,Factory.app,N205-3,Turns leads into paying customers,company data
+N206,Investible,AEV Robotics,N206-1,Founder's decades at General Motors,public
+N206,Investible,AEV Robotics,N206-2,New approach to vehicles,public
+N206,Investible,AEV Robotics,N206-3,Demand for electric transport,public
+N207,Investible,Effi,N207-1,Founder's experience in lending,public
+N207,Investible,Effi,N207-2,Pilot converted far above the usual rate,company data
+N208,Investible,MerchantSpring,N208-1,Sellers now juggle many marketplaces,public
+N208,Investible,MerchantSpring,N208-2,Founder ran Catch.com.au,public
+N208,Investible,MerchantSpring,N208-3,65+ clients,company data
+N209,Investible,Rental Heroes,N209-1,"Knowledge, passion and drive since meeting in 2019",people
+N209,Investible,Rental Heroes,N209-2,Large agency brands as customers,public
+N209,Investible,Rental Heroes,N209-3,Rules are changing property management,public
+N210,Investible,AirRobe,N210-1,Tenacious founder,people
+N210,Investible,AirRobe,N210-2,Fast-growing global market,public
+N210,Investible,AirRobe,N210-3,Founder built the first version herself,public
+N211,Investible,WORK180,N211-1,Professional and passionate from the first meetings,people
+N211,Investible,WORK180,N211-2,Can scale quickly,company data
+N212,Investible,NEXL,N212-1,Founder's knowledge and standing in law,public
+N212,Investible,NEXL,N212-2,Early traction,company data
+N212,Investible,NEXL,N212-3,Law firm leaders invested,public
+N213,Investible,Apate.ai,N213-1,Realism of the bots,company data
+N213,Investible,Apate.ai,N213-2,CBA and TPG engagements,company data
+N213,Investible,Apate.ai,N213-3,Strong pipeline of large companies,company data
+N213,Investible,Apate.ai,N213-4,Founder's ten years leading cyber research,public
+N213,Investible,Apate.ai,N213-5,Banks spend heavily on scams,public
+N214,Investible,Bspkl,N214-1,Hydrogen targets are rising,public
+N214,Investible,Bspkl,N214-2,Uses far less iridium,public
+N214,Investible,Bspkl,N214-3,Captivated by the founders,people
+N214,Investible,Bspkl,N214-4,Scientist who sought a commercial partner early,people
+N215,Investible,Bygen (follow-on),N215-1,Commercial sense and openness to feedback,people
+N215,Investible,Bygen (follow-on),N215-2,Strong commercial traction,company data
+N215,Investible,Bygen (follow-on),N215-3,Cheaper and better than rivals,company data
+N216,Investible,Bygen (first),N216-1,Process needs no added heat,company data
+N216,Investible,Bygen (first),N216-2,Founder's PhD in the field,public
+N216,Investible,Bygen (first),N216-3,Showed he could move from researcher to CEO,people
+N217,Investible,CarbonHQ,N217-1,Carbon projects grow 30% a year and run on Excel,public
+N217,Investible,CarbonHQ,N217-2,Won a UN climate challenge,public
+N217,Investible,CarbonHQ,N217-3,Co-founder's twenty years in product,public
+N218,Investible,CIM,N218-1,Known the founder for over five years,people
+N218,Investible,CIM,N218-2,Among the most determined founders met,people
+N218,Investible,CIM,N218-3,Climate goals made energy savings a board topic,public
+N218,Investible,CIM,N218-4,Cuts energy use by 18 to 22%,company data
+N219,Investible,Consultmed,N219-1,Poor referrals cost hospitals revenue,public
+N219,Investible,Consultmed,N219-2,Entrepreneurial spirit seen by the committee and others,people
+N219,Investible,Consultmed,N219-3,Founder is a doctor,public
+N219,Investible,Consultmed,N219-4,Growth into nearby hospitals,company data
+N220,Investible,CounterCurrent,N220-1,Founder is a leading ocean scientist,public
+N220,Investible,CounterCurrent,N220-2,Hardware creates data no one else has,company data
+N220,Investible,CounterCurrent,N220-3,Captains do not trust weather tools,public
+N221,Investible,DataFarming,N221-1,"Reached 28,000 farms in four years",public
+N221,Investible,DataFarming,N221-2,Many users pay for the premium product,company data
+N221,Investible,DataFarming,N221-3,Reference calls showed deep trust in the brand,company data
+N221,Investible,DataFarming,N221-4,Extra revenue from crop data,company data
+N222,Investible,DeCarice,N222-1,Worked with the founders for twelve months first,people
+N222,Investible,DeCarice,N222-2,Founder has 240 papers on engines,public
+N222,Investible,DeCarice,N222-3,Batteries are too heavy for big machines,public
+N222,Investible,DeCarice,N222-4,Cuts emissions by up to 85%,public
+N223,Investible,Digital Harvest,N223-1,Founder's earlier exit,public
+N223,Investible,Digital Harvest,N223-2,Strong will and perseverance,people
+N223,Investible,Digital Harvest,N223-3,Higher yield for growers,company data
+N223,Investible,Digital Harvest,N223-4,Focus on the customer,people
+N224,Investible,Directo,N224-1,Stayed in touch for two years after passing,people
+N224,Investible,Directo,N224-2,Presented to the committee without slides,people
+N224,Investible,Directo,N224-3,Founder is an industry insider,public
+N224,Investible,Directo,N224-4,240 pharmacies and 61 suppliers,company data
+N225,Investible,Earthodic,N225-1,Founder's near-decade obsession came through on every call,people
+N225,Investible,Earthodic,N225-2,Trials with large packaging groups,company data
+N225,Investible,Earthodic,N225-3,Co-founders cover different skills,public
+N226,Investible,Esper Satellites,N226-1,Experts they trust checked the technology,company data
+N226,Investible,Esper Satellites,N226-2,Much lower cost per wavelength,public
+N226,Investible,Esper Satellites,N226-3,Farmers lack steady quality data,public
+N227,Investible,Evidentli,N227-1,"Founders' records in medical AI, Microsoft and Apple",public
+N227,Investible,Evidentli,N227-2,Accuracy of the technology,company data
+N228,Investible,FlyORO,N228-1,Airlines need cleaner fuel,public
+N228,Investible,FlyORO,N228-2,Works with any fuel maker,public
+N228,Investible,FlyORO,N228-3,Founder's ten years in oil and gas,public
+N229,Investible,Fugu Carbon,N229-1,Founders' records at Sun Cable,public
+N229,Investible,Fugu Carbon,N229-2,"Drawn to hard, ambitious problems",people
+N229,Investible,Fugu Carbon,N229-3,Can be deployed now and improve,public
+N230,Investible,Gega Elements,N230-1,Gallium supply is controlled by one country,public
+N230,Investible,Gega Elements,N230-2,Founders' expertise in metals,public
+N230,Investible,Gega Elements,N230-3,Knew the founder for four years before he started,people
+N230,Investible,Gega Elements,N230-4,Technical checks and an industry partner,company data
+N231,Investible,Good Heat,N231-1,Industrial heat drives a fifth of emissions,public
+N231,Investible,Good Heat,N231-2,Founder delivered 2 GW of projects,public
+N231,Investible,Good Heat,N231-3,People they called named their technical lead as the best,people
+N231,Investible,Good Heat,N231-4,Early partnerships,company data
+N232,Investible,Grw AI,N232-1,Watched how fast they build since mid-2023,people
+N232,Investible,Grw AI,N232-2,Landing large US customers,company data
+N232,Investible,Grw AI,N232-3,No customers lost,company data
+N232,Investible,Grw AI,N232-4,Reference calls were positive,company data
+N232,Investible,Grw AI,N232-5,Founders' records in sales and machine learning,public
+N233,Investible,Hachiko,N233-1,Storage is moving to shared batteries,public
+N233,Investible,Hachiko,N233-2,Founder's decade in energy trading,public
+N233,Investible,Hachiko,N233-3,Long-term contracts signed,company data
+N233,Investible,Hachiko,N233-4,Built a full system in nine months,company data
+N234,Investible,Harvest B,N234-1,Knew a co-founder from an earlier career,people
+N234,Investible,Harvest B,N234-2,Costs no more than meat,public
+N234,Investible,Harvest B,N234-3,CEO's twenty years scaling businesses,public
+N234,Investible,Harvest B,N234-4,Demand in catering and aged care,public
+N235,Investible,Hatch,N235-1,Founders built The Iconic and Zip,public
+N235,Investible,Hatch,N235-2,Customers spoke well of it in checks,company data
+N235,Investible,Hatch,N235-3,Matching system built over four years,public
+N235,Investible,Hatch,N235-4,Young people want different things from work,public
+N236,Investible,Invest Inya Farmer,N236-1,Founder's passion and deep knowledge,people
+N236,Investible,Invest Inya Farmer,N236-2,Idea can scale,public
+N237,Investible,Kara Technologies,N237-1,Founder has partial deafness himself,public
+N237,Investible,Kara Technologies,N237-2,Partnerships with large tech and media firms,company data
+N237,Investible,Kara Technologies,N237-3,Conviction in the founders,people
+N237,Investible,Kara Technologies,N237-4,US emergency alerts are a proven market,public
+N238,Investible,Kite Magnetics (follow-on),N238-1,Thirty years of university research,public
+N238,Investible,Kite Magnetics (follow-on),N238-2,Motors up to half the weight,public
+N238,Investible,Kite Magnetics (follow-on),N238-3,Progress in both research and production,company data
+N238,Investible,Kite Magnetics (follow-on),N238-4,Senior hires,public
+N239,Investible,Kite Magnetics (first),N239-1,Thirty years of university research,public
+N239,Investible,Kite Magnetics (first),N239-2,Experts and possible customers confirmed the key measure,company data
+N239,Investible,Kite Magnetics (first),N239-3,Entrepreneurial qualities impressed them most,people
+N239,Investible,Kite Magnetics (first),N239-4,Electric flight is coming,public
+N240,Investible,LIGR,N240-1,Saw grit and execution first hand after investing,people
+N240,Investible,LIGR,N240-2,Hit every milestone through Covid,company data
+N240,Investible,LIGR,N240-3,Growth across sports and countries,company data
+N241,Investible,Lumonus,N241-1,US$11bn market,public
+N241,Investible,Lumonus,N241-2,"280,000 treatments supported",company data
+N241,Investible,Lumonus,N241-3,Leaders worked together for seven years,public
+N242,Investible,Mist,N242-1,Student migration is growing,public
+N242,Investible,Mist,N242-2,Founders' records in banking and Marley Spoon,public
+N242,Investible,Mist,N242-3,Students want one place for everything,public
+N243,Investible,National Renewable Network,N243-1,Worked beside the team in the same building,people
+N243,Investible,National Renewable Network,N243-2,Customers call it a real pain killer,company data
+N243,Investible,National Renewable Network,N243-3,Solar is cutting energy retailers' income,public
+N243,Investible,National Renewable Network,N243-4,Long-term locked-in revenue,company data
+N244,Investible,Next World,N244-1,Founder scaled a training business to $20M,public
+N244,Investible,Next World,N244-2,Risky industries need better training,public
+N245,Investible,Novalith,N245-1,Lithium demand will grow at least ten times,public
+N245,Investible,Novalith,N245-2,Founders' scale-up and academic experience,public
+N245,Investible,Novalith,N245-3,Practical approach with huge ambition,people
+N246,Investible,Outlier Space,N246-1,$45bn flowed into space in 2025,public
+N246,Investible,Outlier Space,N246-2,Varda proved making goods in orbit works,public
+N247,Investible,Protos Labs,N247-1,Data breaches keep getting costlier,public
+N247,Investible,Protos Labs,N247-2,Founders ran cyber work at Booz Allen,public
+N247,Investible,Protos Labs,N247-3,Large Singapore clients,company data
+N247,Investible,Protos Labs,N247-4,S$600K government grant,public
+N248,Investible,Quantum Brilliance,N248-1,Followed the team for almost two years,people
+N248,Investible,Quantum Brilliance,N248-2,Saw hustle and resilience first hand,people
+N248,Investible,Quantum Brilliance,N248-3,Former IBM executive joined,public
+N248,Investible,Quantum Brilliance,N248-4,Technology that is hard to copy,public
+N249,Investible,Rakamin,N249-1,Indonesia is short of tech workers,public
+N249,Investible,Rakamin,N249-2,Founder's second company,public
+N249,Investible,Rakamin,N249-3,"70,000 people trained",public
+N250,Investible,Renewable Metals,N250-1,About 30% lower costs than rivals,company data
+N250,Investible,Renewable Metals,N250-2,Battery demand up ten times,public
+N250,Investible,Renewable Metals,N250-3,Tenacity seen on a visit to the plant,people
+N250,Investible,Renewable Metals,N250-4,CEO impressed the team through the checks,people
+N251,Investible,Restoplus,N251-1,Revenue many times the money raised,company data
+N251,Investible,Restoplus,N251-2,Founder ran a cafe and worked in banking,public
+N251,Investible,Restoplus,N251-3,Customer-first and driven,people
+N251,Investible,Restoplus,N251-4,Restaurants juggle too many suppliers,public
+N252,Investible,Seminal,N252-1,Founder's passion is clear within minutes,people
+N252,Investible,Seminal,N252-2,Art licensing is hard to deal with,public
+N252,Investible,Seminal,N252-3,Product impressed the team,company data
+N253,Investible,Shipeezi,N253-1,Grit since arriving with two suitcases,people
+N253,Investible,Shipeezi,N253-2,Former Woolworths logistics chief is involved,public
+N253,Investible,Shipeezi,N253-3,Passion in many conversations,people
+N254,Investible,Sicona,N254-1,Electric cars are growing with policy support,public
+N254,Investible,Sicona,N254-2,Batteries hold 20 to 50% more energy,public
+N254,Investible,Sicona,N254-3,Founders' records in batteries,public
+N254,Investible,Sicona,N254-4,Determination and resilience,people
+N255,Investible,Solar AI,N255-1,Almost 100 projects with four staff,company data
+N255,Investible,Solar AI,N255-2,Incentives across Southeast Asia,public
+N255,Investible,Solar AI,N255-3,New plan lifted customer growth,company data
+N256,Investible,SoMin.ai,N256-1,Founder's PhD is the technology,public
+N256,Investible,SoMin.ai,N256-2,Founder did checks on them too,people
+N256,Investible,SoMin.ai,N256-3,Case study with very clear product fit,company data
+N257,Investible,SPEC Toolbox,N257-1,Followed the company for 18 months,people
+N257,Investible,SPEC Toolbox,N257-2,Revenue grew 13 times in that time,company data
+N257,Investible,SPEC Toolbox,N257-3,Founders respected in construction,public
+N257,Investible,SPEC Toolbox,N257-4,Engineers rely on spreadsheets,public
+N258,Investible,Structure Pal,N258-1,Works inside Autodesk Revit,public
+N258,Investible,Structure Pal,N258-2,Tested by large building firms,company data
+N258,Investible,Structure Pal,N258-3,Founder's decade in construction tech,public
+N259,Investible,Switchboard,N259-1,Early customers gave strong feedback,company data
+N259,Investible,Switchboard,N259-2,Founder saw the problem at Ofload and Uber,public
+N259,Investible,Switchboard,N259-3,Each customer brings in trading partners,company data
+N260,Investible,Syenta,N260-1,"Impressed by progress between two meetings, two years apart",people
+N260,Investible,Syenta,N260-2,AI needs more chip capacity,public
+N260,Investible,Syenta,N260-3,US$15M in likely contracts,company data
+N260,Investible,Syenta,N260-4,Founders' technical backgrounds,public
+N261,Investible,Tability,N261-1,Founders met at Atlassian,public
+N261,Investible,Tability,N261-2,Attention to detail and speed in every meeting,people
+N261,Investible,Tability,N261-3,Use grows eight times within a customer in a month,company data
+N261,Investible,Tability,N261-4,Remote work makes goals harder,public
+N262,Investible,TeOra,N262-1,Disease costs fish farms billions,public
+N262,Investible,TeOra,N262-2,Founder's research career,public
+N262,Investible,TeOra,N262-3,Product is proven and easy to add,company data
+N263,Investible,Tictag,N263-1,AI needs clean data,public
+N263,Investible,Tictag,N263-2,Founders worked together at an AI startup,public
+N263,Investible,Tictag,N263-3,"Enthusiastic, ambitious and coachable",people
+N263,Investible,Tictag,N263-4,Platform makes the work feel like a game,company data
+N264,Investible,Stables (Tiiik),N264-1,Licensed in a risky sector,public
+N264,Investible,Stables (Tiiik),N264-2,Experienced founding team,public
+N264,Investible,Stables (Tiiik),N264-3,Interest in digital finance,public
+N265,Investible,tikpay,N265-1,Founder's 30 years in ticketing,public
+N265,Investible,tikpay,N265-2,Can attract experienced people,people
+N265,Investible,tikpay,N265-3,Could lift operator income by 20%,public
+N266,Investible,TRENDii,N266-1,Followed the founder for three years,people
+N266,Investible,TRENDii,N266-2,Took their early feedback and stayed in touch,people
+N266,Investible,TRENDii,N266-3,Traction grew over that time,company data
+N267,Investible,Truescope,N267-1,Founder grew a media company to $127M,public
+N267,Investible,Truescope,N267-2,Product demo impressed them,company data
+N267,Investible,Truescope,N267-3,Impressed by the US head when they met her,people
+N267,Investible,Truescope,N267-4,US launch plan,public
+N268,Investible,Veyor,N268-1,Customers save four to five hours a day,company data
+N268,Investible,Veyor,N268-2,70+ customers and strong retention,company data
+N268,Investible,Veyor,N268-3,A portfolio founder vouched for the founder's grit,people
+N268,Investible,Veyor,N268-4,Advised by the founders of Aconex,public
+N269,Investible,Voltavate,N269-1,Energy storage is growing fast,public
+N269,Investible,Voltavate,N269-2,Patented process,public
+N269,Investible,Voltavate,N269-3,Founder's third company,public
+N270,Investible,VXB Aerospace,N270-1,Founder's PhD in propulsion,public
+N270,Investible,VXB Aerospace,N270-2,Techstars Space program,public
+N270,Investible,VXB Aerospace,N270-3,Satellite makers need better thrusters,public
+N271,Investible,Xefco,N271-1,Founder sold a company to Dolby,public
+N271,Investible,Xefco,N271-2,Uses no water and far less energy,public
+N271,Investible,Xefco,N271-3,Left a good business to solve this,people
+N272,Investible,ZeroJet,N272-1,New Zealand's marine skills,public
+N272,Investible,ZeroJet,N272-2,Demand from large boat makers,company data
+N272,Investible,ZeroJet,N272-3,Passion and dedication,people
+N272,Investible,ZeroJet,N272-4,Boats must cut emissions,public
+N273,Investible,Inspace XR,N273-1,"Passionate, hard-working team",people
+N273,Investible,Inspace XR,N273-2,Founders' records at AMP Ventures and in VR,public
+N273,Investible,Inspace XR,N273-3,Early revenue from large property firms,company data
+N273,Investible,Inspace XR,N273-4,Little direct competition,public

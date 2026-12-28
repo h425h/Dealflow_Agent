@@ -9,6 +9,11 @@ load_dotenv()
 
 
 class TavilyConnector(Connector):
+    def __init__(self, exclude_domains: list[str] | None = None, end_date: str | None = None):
+        """Optional limits: sites to leave out, and the latest date (YYYY-MM-DD) to return."""
+        limits = {"exclude_domains": exclude_domains, "end_date": end_date}
+        self._limits = {k: v for k, v in limits.items() if v}
+
     @property
     def name(self) -> str:
         return "tavily"
@@ -26,7 +31,7 @@ class TavilyConnector(Connector):
 
         try:
             client = TavilyClient(api_key=api_key)
-            response = client.search(query=query, max_results=max_results)
+            response = client.search(query=query, max_results=max_results, **self._limits)
         except Exception as exc:
             return ConnectorResult(
                 source=self.name,
