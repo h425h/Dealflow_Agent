@@ -79,6 +79,17 @@ python -m eye_contact compare              # results, model by model
 claude mcp add eye-contact -- python -m eye_contact mcp   # from this folder
 ```
 
+## The website
+
+`public/` is the page and `api/brief.py` is the agent behind it, streaming each step as it works.
+To host your own on Vercel, import this repo, keep every default and add two environment variables:
+`BONSAI_API_KEY` and `TAVILY_API_KEY`. The keys stay on the server. Without them the page still
+shows the study and hides the agent.
+
+Each visitor gets 4 runs an hour, and the site stops at about 25 a day (`EYE_PER_DAY` changes it).
+Those counts live in memory, so leave pay-as-you-go off in Tavily and its monthly allowance is the
+hard stop. Edit the page in `site/`, then run `python scripts/build_site.py`.
+
 ## What to doubt
 
 - Firms write notes after the fact, and only about deals they did. This shows what they say

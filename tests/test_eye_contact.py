@@ -1,9 +1,12 @@
+import asyncio
 import io
 import json
+import time
 from types import SimpleNamespace
 
 import pytest
 
+from api import brief as brief_api
 from connectors.base import ConnectorResult
 from eye_contact import agent, blind, mcp, study
 from eye_contact.__main__ import main
@@ -243,3 +246,98 @@ def test_model_retries_then_reports_without_the_key(monkeypatch):
         Model("m", "https://api.example/v1/", "sk-secret", "m1").chat([])
     assert len(seen) == 3 and seen[0] == "https://api.example/v1/chat/completions"
     assert "sk-secret" not in str(e.value)
+
+
+# The website's agent
+
+REAL_SEARCH = brief_api.Search
+
+
+def web_call(app, method="POST", path="/api/brief", body=b"", ip=b"1.1.1.1"):
+    sent = []
+
+    async def receive():
+        return {"type": "http.request", "body": body, "more_body": False}
+
+    async def send(message):
+        sent.append(message)
+    asyncio.run(app({"type": "http", "method": method, "path": path,
+                     "headers": [(b"x-real-ip", ip)]}, receive, send))
+    return sent[0]["status"], b"".join(m.get("body", b"") for m in sent[1:])
+
+
+@pytest.fixture
+def site(monkeypatch):
+    monkeypatch.setattr(brief_api, "limits", brief_api.Limits())
+    monkeypatch.setattr(brief_api, "cache", {})
+    monkeypatch.setattr(brief_api, "on", lambda: True)
+    monkeypatch.setattr(brief_api, "Search", web)
+    monkeypatch.setattr(brief_api.Model, "named", lambda n: Script(
+        call("search", {"query": "Loomly"}), call("hand_over", DRAFT)))
+    return brief_api
+
+
+def test_site_streams_steps_then_the_brief(site):
+    status, body = web_call(site.app, body=b'{"company": " Loomly "}')
+    steps = [json.loads(x) for x in body.splitlines()]
+    assert status == 200 and [s["step"] for s in steps] == ["search", "checking", "done"]
+    assert steps[-1]["brief"]["findings"] == [GOOD] and steps[-1]["brief"]["held_back"] == 0
+    again = web_call(site.app, body=b'{"company": "LOOMLY"}')[1].splitlines()
+    assert len(again) == 1 and site.limits.running == 0
+
+
+@pytest.mark.parametrize("body", [b"", b"[]", b'{"company": 5}', b'{"company": "!!"}',
+                                  b'{"company": "' + b"x" * 61 + b'"}', b"x" * 5000])
+def test_site_only_takes_a_company_name(site, body):
+    assert web_call(site.app, body=body)[0] == 400
+
+
+def test_site_limits_each_person_and_the_day(site):
+    ask = b'{"company": "Loomly"}'
+    assert [web_call(site.app, body=ask)[0] for _ in range(5)] == [200] * 4 + [429]
+    assert web_call(site.app, body=ask, ip=b"2.2.2.2")[0] == 200
+    site.limits.day.extend([time.time()] * site.PER_DAY)
+    assert web_call(site.app, body=ask, ip=b"3.3.3.3")[0] == 429
+
+
+def test_site_never_shows_an_error_or_a_key(site, monkeypatch):
+    def broken(name):
+        raise ModelError("tn_secret at https://inside")
+    monkeypatch.setattr(site.Model, "named", broken)
+    body = web_call(site.app, body=b'{"company": "Loomly"}')[1]
+    assert b"failed" in body and b"tn_secret" not in body and b"inside" not in body
+
+
+def test_site_says_so_when_search_fails(site, monkeypatch):
+    def out(self, query, max_results=10):
+        return ConnectorResult(source="tavily", query=query, items=[], confidence=0, error="432")
+    monkeypatch.setattr(brief_api.TavilyConnector, "search", out)
+    monkeypatch.setattr(brief_api, "Search", REAL_SEARCH)
+    steps = web_call(site.app, body=b'{"company": "Loomly"}')[1].splitlines()
+    assert json.loads(steps[-1]) == site.FAILED
+
+
+def test_site_gives_up_before_the_host_does(site, monkeypatch):
+    monkeypatch.setattr(site, "GIVE_UP", 0.05)
+    monkeypatch.setattr(site.Model, "named", lambda n: time.sleep(0.3))
+    steps = web_call(site.app, body=b'{"company": "Loomly"}')[1].splitlines()
+    assert [json.loads(x) for x in steps] == [site.FAILED] and site.limits.running == 0
+
+
+def test_site_is_off_without_keys(monkeypatch):
+    monkeypatch.setattr("eye_contact.models.load_dotenv", lambda: None)
+    for k in ("BONSAI_API_KEY", "TAVILY_API_KEY"):
+        monkeypatch.delenv(k, raising=False)
+    assert json.loads(web_call(brief_api.app, "GET")[1]) == {"on": False}
+    assert web_call(brief_api.app, body=b'{"company": "Loomly"}')[0] == 503
+
+
+def test_agent_stops_searching_when_time_is_up():
+    model = Script(call("search", {"query": "x"}), call("hand_over", DRAFT))
+    list(agent.steps("Loomly", model, web(), seconds=-1))
+    assert any("No searches left" in m["content"] for m in model.seen)
+
+
+def test_built_page_is_current():
+    from scripts.build_site import OUT, build
+    assert OUT.read_text(encoding="utf-8") == build()

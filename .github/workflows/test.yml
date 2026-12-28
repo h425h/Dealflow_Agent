@@ -12,6 +12,7 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.13" }
       - run: pip install -r requirements.txt pytest ruff
-      - run: ruff check eye_contact tests
+      - run: ruff check eye_contact api tests scripts/build_site.py
       - run: python -m pytest -q
+      - run: python scripts/build_site.py --check
       - run: python -m eye_contact study

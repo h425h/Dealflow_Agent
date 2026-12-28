@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Eye Contact</title>
+<meta name="claude:search" content="A study of 273 published investment notes from seven Australian venture firms, with 1,084 reasons sorted by whether they could be found on the web, needed company data, or needed time with people. Explore every reason as a dot field, filter by firm, play a ten question sorting game, search the list, and read how an agent built on it knows when to stop. White page with grey, blue and vermilion squares.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15140f);--ink:light-dark(#12110e,#f5f3ec);--soft:light-dark(#5c5a53,#b3b0a6);--line:light-dark(#dcdad3,#38362f);--k0:light-dark(#b9b7ae,#6f6d65);--k1:light-dark(#2456d6,#6f97ff);--k2:light-dark(#f04a16,#ff6a36);--plane:light-dark(#f2f1ec,#1f1e18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5.2vw,58px);max-width:17ch}h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+p{max-width:64ch;margin:14px 0 0}a{color:inherit;text-underline-offset:3px}.soft{color:var(--soft)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--k1);outline-offset:2px}
+.sq{display:inline-block;width:.72em;height:.72em;margin-right:.45em;background:var(--c)}
+.c0{--c:var(--k0)}.c1{--c:var(--k1)}.c2{--c:var(--k2)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.top p{margin:0}#who{margin-top:34px;font-weight:700}.field{display:flex;gap:0;margin-top:-6px}.field>div{flex:none}
+.lab{height:84px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 6px 10px 0;line-height:1.2;font-size:15px}.lab b{font-size:clamp(28px,4.4vw,50px);line-height:1;letter-spacing:-.03em}
+.dots{display:grid;grid-template-columns:repeat(var(--n),var(--p));grid-auto-rows:var(--p)}
+.dots i{background:var(--c);margin:0 1.5px 1.5px 0}.dots i:hover,.dots i.on{background:var(--ink)}
+.pick{border-top:2px solid var(--ink);margin-top:22px;padding-top:12px;min-height:86px}.pick b{font-size:21px;line-height:1.25;display:block;font-weight:700}
+@media(max-width:640px){.top{grid-template-columns:minmax(0,1fr)}.lab{height:92px;font-size:13px}.pick b{font-size:19px}}
+</style>
+<header class="band"><div class="in">
+<div class="top"><h1>Over half of why VCs invest can’t be searched</h1>
+<p>Seven Australian firms publish notes on why they backed a company. Here are 273 of them and the 1,084 reasons inside, each sorted by who could have known it. Every square is one reason. Tap one.</p></div>
+<p id="who"></p><div class="field" id="field"></div>
+<div class="pick" id="pick" aria-live="polite"></div>
+</div></header>
+
+<style>
+#try{background:var(--k1);color:#fff}
+#try form{display:flex;gap:10px;margin-top:22px;max-width:680px}#try input{flex:1;min-height:56px;border:0;padding:0 16px;background:#fff;color:#12110e;font-size:19px}#try button{min-height:56px;border:0;background:#12110e;color:#fff;font-weight:700;padding:0 26px}#try button:disabled{opacity:.6;cursor:wait}#try :focus-visible{outline-color:#12110e}
+#steps{list-style:none;padding:0;margin:20px 0 0;max-width:680px}#steps li{padding:7px 0;border-top:1px solid rgba(255,255,255,.35)}
+#brief{background:var(--bg);color:var(--ink);padding:clamp(18px,3vw,34px);margin-top:26px}#brief h3{font-size:28px;margin:0;line-height:1.1}#brief h4{font-size:19px;margin:26px 0 0;border-top:12px solid var(--c);padding-top:10px}#brief ul,#brief ol{margin:8px 0 0;padding-left:22px}#brief li{padding:6px 0}#brief ol span{display:block;color:var(--soft)}#brief a{overflow-wrap:anywhere}
+@media(max-width:520px){#try form{flex-direction:column}#try input{flex:none}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #try{background:#1d449f}}:root[data-theme=dark] #try{background:#1d449f}
+</style>
+<section class="band" id="try" hidden><div class="in"><h2>Run it on a company</h2>
+<p>Type a startup. The agent searches the web, drops any claim it can’t back up, and gives you the questions to ask on the call. It takes a minute or two.</p>
+<form id="form"><input id="company" name="company" maxlength="60" autocomplete="off" placeholder="A startup’s name" aria-label="Company name" required><button id="run">Run it</button></form>
+<ol id="steps" aria-live="polite"></ol><div id="brief" hidden></div>
+<p style="opacity:.85">An AI model writes this, so check it before you rely on it. The name you type goes to the model (Bonsai 2.5) and the search service (Tavily), and a finished brief is kept for up to a day. Please enter companies, not people.</p></div></section>
+
+<style>
+#firms{background:var(--plane)}#firms .row{display:grid;grid-template-columns:120px minmax(0,1fr) 88px;gap:14px;align-items:center;width:100%;min-height:48px;border:0;border-top:1px solid var(--line);background:none;text-align:left;padding:6px 8px}
+#firms .row:hover{background:var(--bg)}#firms .row[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.bar{display:flex;height:24px;gap:2px}.bar span{background:var(--c)}.num{text-align:right;font-variant-numeric:tabular-nums}.num small{display:block;font-size:13px;opacity:.75;line-height:1.1}
+#rows{margin-top:24px;border-bottom:1px solid var(--line)}
+@media(max-width:640px){#firms .row{grid-template-columns:88px minmax(0,1fr) 62px;gap:10px;font-size:15px}}
+</style>
+<section class="band" id="firms"><div class="in"><h2>Every firm leans on something no web page has</h2>
+<p>Pick a firm to see only its reasons above. The figure on the right is the share an agent couldn’t have found.</p>
+<div id="rows"></div>
+<p class="soft">Across all 273 notes the figure is 53%, with a 95% range of 51% to 56%. Smaller firms carry wider ranges: Square Peg’s is 37% to 53%, Tidal’s 41% to 59%. Figures are rounded.</p></div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:2fr 1.2fr 4fr;gap:2px;margin-top:28px}.cols>div{border-top:14px solid var(--c);padding:12px 16px 0 0}.cols ul{list-style:none;margin:8px 0 0;padding:0}.cols li{padding:8px 0;border-top:1px solid var(--line);line-height:1.35}.cols b{font-weight:700}
+.late{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:32px}.late h3{margin:0;font-size:26px;line-height:1.1}.late p{margin-top:8px}
+@media(max-width:760px){.cols,.late{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="band"><div class="in"><h2>One deal, taken apart</h2>
+<p>Blackbird’s note on <a href="https://www.blackbird.vc/blog/why-we-fell-for-the-founders-building-sports-data-layer-our-investment-in-superstat">Superstat</a> gives seven reasons. Most came from eleven months of knowing the founders.</p>
+<div class="cols">
+<div class="c0"><b>On the web</b><ul><li>Most grassroots games are filmed but never measured</li><li>Computer vision and compute costs just became good enough</li></ul></div>
+<div class="c1"><b>In the company’s data</b><ul><li>2,363 games and 5,135 monthly users in sixteen weeks</li></ul></div>
+<div class="c2"><b>With the people</b><ul><li>Eleven months of watching the ambition grow</li><li>How much the team learned in ten weeks</li><li>What each founder gave up to do it</li><li>The team could not wait to work with them</li></ul></div>
+</div></div></section>
+
+<section class="band" style="background:var(--k2);color:#12110e"><div class="in"><h2>Three firms passed, then changed their mind</h2>
+<div class="late">
+<div><h3>Alloy</h3><p>Square Peg passed at pre-seed because it didn’t know the founder well. It led the seed after watching him go deeper and hearing others vouch for him. <a href="https://www.squarepeg.vc/blog/investment-notes-alloy-robotics">Read the note</a></p></div>
+<div><h3>Qwilr</h3><p>Airtree met the team before their 2016 seed round and didn’t invest. The founders kept sending updates, and Airtree led their Series A. <a href="https://www.airtree.vc/open-source-vc/reimagining-customer-communication-our-investment-in-qwilr">Read the note</a></p></div>
+<div><h3>Directo</h3><p>Investible’s committee passed in 2019. Both sides stayed in touch, and it invested two years later. <a href="https://www.investible.com/blog/investment-notes-directo">Read the note</a></p></div>
+</div></div></section>
+
+<style>
+#game .q{font-size:clamp(24px,3.4vw,38px);font-weight:700;line-height:1.15;min-height:3.5em;margin:26px 0 0;max-width:26ch;display:flex;align-items:center}
+.ans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.ans button,#go{min-height:64px;border:2px solid var(--ink);background:none;font-weight:700;padding:8px 10px;line-height:1.2}
+.ans button:hover:not(:disabled),#go:hover{background:var(--ink);color:var(--bg)}.ans button:disabled{cursor:default;opacity:.45}.ans button.right{opacity:1;background:var(--c);border-color:var(--c);color:light-dark(#fff,#12110e)}.ans button.c0.right,.ans button.c2.right{color:#12110e}.ans button.mine{opacity:1}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;min-height:76px;margin-top:12px}.foot p{margin:0;flex:1 1 280px}#go{min-height:48px;padding:0 22px;background:var(--ink);color:var(--bg)}
+</style>
+<section class="band" id="game"><div class="in"><h2>Would an agent know this?</h2>
+<p>Ten real reasons. Say where each one came from, then see how it was sorted.</p>
+<div class="q" id="q"></div>
+<div class="ans" id="ans"><button class="c0" data-k="0">On the web</button><button class="c1" data-k="1">Company data</button><button class="c2" data-k="2">With people</button></div>
+<div class="foot"><p id="say" aria-live="polite"></p><button id="go" hidden>Next</button></div></div></section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:28px}.how div{background:var(--bg);padding:18px}.how b{display:block;font-size:20px;line-height:1.2;margin-bottom:6px}
+.no{list-style:none;padding:0;margin:12px 0 0;max-width:640px}.no li{border-top:1px solid var(--line);padding:11px 0}
+h3.sub{font-size:24px;margin:44px 0 0;line-height:1.15}
+@media(max-width:860px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--plane)"><div class="in"><h2>So I built an agent that knows where to stop</h2>
+<p>My deal-flow agent screened well on public data, then ran out of road. This one does the public half and hands the rest to a person.</p>
+<div class="how">
+<div><b>It searches</b>Market, timing, what each founder did before, and any public progress.</div>
+<div><b>It says what it can’t know</b>Sorted into what the company would have to show you and what only time with people tells you.</div>
+<div><b>You write your view first</b>It gives you up to five questions. Only a person can approve the brief, and you note what would change your mind.</div>
+<div><b>You log the call</b>It records which answers moved you, so you learn what your meetings are worth.</div>
+</div>
+<h3 class="sub">Plain code checks every claim, not the model</h3>
+<p>The investor never sees a claim that:</p>
+<ul class="no"><li>links a page the search never returned</li><li>quotes words that aren’t on that page</li><li>uses a number the quote doesn’t have</li><li>gives a view on a founder’s character, because that call is theirs</li></ul>
+<h3 class="sub">The blind test comes next</h3>
+<p>Hide a real investment note, run the agent on that company, and compare its work with what the partner wrote. How many public reasons did it find? Would its questions have reached the rest? How often did it bluff? Different models take the same test. There are no results yet.</p>
+</div></section>
+
+<style>
+.find{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.find input{flex:1 1 260px;min-height:48px;padding:0 14px;border:2px solid var(--ink);background:var(--bg);font-size:17px}
+#list{list-style:none;margin:16px 0 0;padding:0}#list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:4px 24px;padding:11px 0;border-top:1px solid var(--line);line-height:1.35}
+#more{min-height:48px;border:2px solid var(--ink);background:none;font-weight:700;padding:0 22px;margin-top:16px}
+.doubt{columns:2;column-gap:56px;margin:22px 0 0;padding:0;list-style:none}.doubt li{break-inside:avoid;padding-bottom:16px}
+@media(max-width:700px){#list li{grid-template-columns:minmax(0,1fr)}.doubt{columns:1}}
+</style>
+<section class="band"><div class="in"><h2>Read all 1,084 reasons</h2>
+<div class="find"><input id="find" type="search" placeholder="Try grit, churn, Canva or a company" aria-label="Search the reasons"></div>
+<p class="soft" id="count" aria-live="polite"></p><ul id="list"></ul><button id="more">Show more</button></div></section>
+
+<section class="band" style="background:var(--plane)"><div class="in"><h2>What to doubt</h2>
+<ul class="doubt">
+<li>Firms write these notes afterwards, and only about deals they did. This shows what they say mattered, not what makes a good company.</li>
+<li>Claude did the sorting. A second set of labels on 50 random reasons matched 40 of them, and matched 46 on the question that matters: public or not.</li><li>The line between company data and people is the softest. A customer reference could sit on either side.</li>
+<li>52 notes were read in full and 221 through their key passages. The public share came out at 45% and 47%.</li>
+<li>“On the web” is generous. It means a page probably existed, not that an agent would have found it.</li>
+<li>The reasons are short descriptions, not quotes. Each links to the firm’s own note.</li>
+<li>Notes run from 2017 to December 2026. Blackbird wrote 86 of the 273, so it weighs most in the total.</li>
+</ul><p>By Harsh Mishra, 29 December 2026.</p></div></section>
+
+<script>{
+const D=/*DATA*/;
+const $=i=>document.getElementById(i),N=['on the web','in the company’s data','with the people'],esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const R=D.reasons.map(([n,k,t],i)=>({i,n,k,t,f:D.notes[n][0],co:D.notes[n][1],url:D.firms[D.notes[n][0]][1]+D.notes[n][2]}));
+let firm=-1,sel=R.find(r=>r.t.startsWith('Watched him go deeper')).i;
+const mine=f=>f<0?R:R.filter(r=>r.f===f),link=r=>`<a href="${esc(r.url)}">${esc(r.co)}, ${esc(D.firms[r.f][0])}</a>`;
+const pick=()=>{const r=R[sel];$('pick').innerHTML=`<b>${esc(r.t)}</b><span class="c${r.k}"><i class="sq"></i>Found ${N[r.k]}. ${link(r)}</span>`;document.querySelectorAll('.dots .on').forEach(e=>e.classList.remove('on'));document.querySelector(`.dots [data-i="${sel}"]`)?.classList.add('on')};
+const draw=()=>{const rs=mine(firm),W=$('field').clientWidth,H=W<560?250:300,p=Math.min(26,Math.max(6,Math.sqrt(W*H/rs.length)*.97)),all=Math.floor(W/p);
+ const c=[0,1,2].map(k=>rs.filter(r=>r.k===k)),rowsN=Math.ceil(rs.length/all);let n=c.map(x=>Math.max(1,Math.round(all*x.length/rs.length)));while(n[0]+n[1]+n[2]>all)n[n.indexOf(Math.max(...n))]--;
+ $('who').textContent=firm<0?'All seven firms':`${D.firms[firm][0]}, ${rs.length} reasons`;
+ $('field').innerHTML=c.map((x,k)=>`<div class="c${k}" style="width:${n[k]*p}px"><div class="lab"><b>${Math.round(100*x.length/rs.length)}%</b>${N[k]}</div><div class="dots" style="--n:${n[k]};--p:${p}px">${x.map(r=>`<i data-i="${r.i}"></i>`).join('')}</div></div>`).join('');
+ if(firm>=0&&R[sel].f!==firm)sel=(c[2][0]||rs[0]).i;pick()};
+const rows=()=>{$('rows').innerHTML=[-1,...D.firms.keys()].map(f=>{const rs=mine(f),s=[0,1,2].map(k=>rs.filter(r=>r.k===k).length/rs.length),notes=f<0?D.notes.length:D.notes.filter(n=>n[0]===f).length;
+ return `<button class="row" id="firm${f+1}" data-f="${f}" aria-pressed="${f===firm}"><span>${f<0?'All firms':esc(D.firms[f][0])}</span><span class="bar" aria-hidden="true">${s.map((x,k)=>`<span class="c${k}" style="width:${x*100}%"></span>`).join('')}</span><span class="num"><b>${Math.round((1-s[0])*100)}%</b><small>${notes} notes</small></span></button>`}).join('')};
+$('field').onclick=$('field').onmouseover=e=>{const i=e.target.dataset?.i;if(i){sel=+i;pick()}};
+$('rows').onclick=e=>{const b=e.target.closest('button');if(!b)return;firm=+b.dataset.f;rows();draw();$(b.id).focus({preventScroll:true});$('field').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+rows();let w=0;const ro=new ResizeObserver(()=>{const x=$('field').clientWidth;if(x!==w){w=x;draw()}});ro.observe($('field'));
+
+let deck,at,score;const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ask=()=>{$('q').textContent=deck[at].t;$('say').textContent=`${at+1} of 10`;$('go').hidden=true;$('ans').hidden=false;for(const b of $('ans').children){b.disabled=false;b.className='c'+b.dataset.k}};
+const start=()=>{deck=shuffle([0,1,2].flatMap(k=>shuffle(R.filter(r=>r.k===k)).slice(0,k===2?4:3)));at=score=0;ask()};
+$('ans').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const r=deck[at],ok=+b.dataset.k===r.k;score+=ok;for(const x of $('ans').children){x.disabled=true;if(+x.dataset.k===r.k)x.classList.add('right')}b.classList.add('mine');$('say').innerHTML=`${ok?'Yes.':'Sorted differently.'} ${link(r)}. ${score} of ${at+1} so far.`;$('go').textContent=at<9?'Next':'See your score';$('go').hidden=false;$('go').focus({preventScroll:true})};
+$('go').onclick=()=>{if(at>=10)return start();if(++at<10)return ask();$('q').textContent=`You matched ${score} of 10`;$('say').textContent='Where you disagreed, the sorting could be wrong too.';for(const b of $('ans').children){b.disabled=true;b.className='c'+b.dataset.k}$('go').textContent='Play again'};
+start();
+
+let shown=12;const list=()=>{const q=$('find').value.trim().toLowerCase(),hit=R.filter(r=>!q||`${r.t} ${r.co} ${D.firms[r.f][0]}`.toLowerCase().includes(q));$('count').textContent=q?`${hit.length} reasons match`:'Grey was on the web, blue in the company’s data, orange with the people.';$('list').innerHTML=hit.slice(0,shown).map(r=>`<li><span class="c${r.k}"><i class="sq"></i>${esc(r.t)}</span><span class="soft">${link(r)}</span></li>`).join('');$('more').hidden=hit.length<=shown};
+$('find').oninput=()=>{shown=12;list()};$('more').onclick=()=>{shown+=40;list()};list();
+
+// The live agent. Shown only where a server is there to run it.
+const kindOf=k=>k==='people'?'with the people':'in the company’s data',site=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return''}};
+const showBrief=b=>{const box=$('brief');box.hidden=false;
+ if(!b.findings.length&&!b.questions.length){box.innerHTML=`<h3>Nothing to show for ${esc(b.company)}</h3><p>The agent found nothing it could back up with a source. Try the full company name.</p>`;return}
+ box.innerHTML=`<h3>${esc(b.company)}</h3>
+ <h4 class="c0">What the web can tell you</h4><ul>${b.findings.map(f=>`<li>${esc(f.claim)} ${/^https?:/.test(f.url)?`<a href="${esc(f.url)}" rel="noopener nofollow">${esc(site(f.url))}</a>`:''}</li>`).join('')||'<li>Nothing it could back up.</li>'}</ul>
+ <h4 class="c1">What it can’t</h4><ul>${b.cannot_know.map(c=>`<li>${esc(c.topic)}. You’d find it ${kindOf(c.kind)}.</li>`).join('')}</ul>
+ <h4 class="c2">Ask on the call</h4><ol>${b.questions.map(q=>`<li><b>${esc(q.question)}</b><span>Would change your mind: ${esc(q.would_change)}</span></li>`).join('')}</ol>
+ ${b.held_back?`<p class="soft">${b.held_back===1?'1 claim was':b.held_back+' claims were'} dropped because nothing backed ${b.held_back===1?'it':'them'} up.</p>`:''}`};
+const add=t=>{const li=document.createElement('li');li.textContent=t;$('steps').append(li)};
+if(/^http/.test(location.protocol)&&!/claude/.test(location.hostname))fetch('/api/brief').then(r=>r.ok?r.json():{}).then(s=>{$('try').hidden=!s.on}).catch(()=>{});
+$('form').onsubmit=async e=>{e.preventDefault();const company=$('company').value.trim();if(!company)return;
+ $('run').disabled=true;$('run').textContent='Running';$('steps').replaceChildren();$('brief').hidden=true;add('Reading up on '+company);let ended=false;
+ try{const r=await fetch('/api/brief',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({company})});
+  if(!r.ok){add((await r.json().catch(()=>({}))).why||'Something went wrong. Try again soon.');ended=true}
+  else{const rd=r.body.getReader(),dec=new TextDecoder();let buf='';
+   for(;;){const{done,value}=await rd.read();buf+=dec.decode(value||new Uint8Array(),{stream:!done});const lines=buf.split('\n');buf=lines.pop();
+    for(const l of lines){if(!l)continue;const m=JSON.parse(l);
+     if(m.step==='search')add('Searching: '+m.query);
+     else if(m.step==='checking')add(`Checking ${m.claims} claims against their sources`);
+     else if(m.step==='failed'){add(m.why);ended=true}
+     else if(m.step==='done'){ended=true;showBrief(m.brief)}}
+    if(done)break}}
+ }catch{}
+ if(!ended)add('The connection dropped. Try again.');
+ $('run').disabled=false;$('run').textContent='Run it'};
+}</script></body></html>
